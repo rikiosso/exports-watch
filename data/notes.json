@@ -1,5 +1,45 @@
 [
  {
+  "action_date": "2026-12-03",
+  "archived_on": "2026-12-03",
+  "jurisdiction": "US",
+  "change_type": "List change",
+  "id": "note-7e4e84ab669e4e5f",
+  "headline": "OFAC SDN list: BUTT, Omer Farooq added under programme tag IRAN-EO13902",
+  "what_changed": "One entry, BUTT, Omer Farooq, was added to the Specially Designated Nationals (SDN) list under programme tag IRAN-EO13902 [CSL:Specially Designated Nationals (SDN) - Treasury Department:59177]. The batch delta count records one addition, and a further 2975 existing entries were updated without listing or delisting [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-2b516197f15a9d55].",
+  "who_is_affected": "The listed party is BUTT, Omer Farooq, and the source gives no entity type, nationality, address or date of birth for this entry [CSL:Specially Designated Nationals (SDN) - Treasury Department:59177].",
+  "instruments": [
+   "Specially Designated Nationals (SDN) list, Treasury Department (programme tag: IRAN-EO13902)"
+  ],
+  "effective_dates": [
+   "not stated in source"
+  ],
+  "licence_posture": "The source states no licence policy, licence exception or general licence for this designation [CSL:Specially Designated Nationals (SDN) - Treasury Department:59177].",
+  "relevance_eu_exporters": "indirect only",
+  "action_items": [
+   "Screen counterparties against entity_id 59177 (BUTT, Omer Farooq) in the SDN list.",
+   "Obtain the underlying Federal Register or Treasury notice for this entry, since the source record gives no FR reference (FR: -)."
+  ],
+  "confidence": "medium",
+  "citations": [
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:59177]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59177"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-2b516197f15a9d55]",
+    "url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": null,
+  "licence_impact": null,
+  "materiality": null
+ },
+ {
   "action_date": "2026-12-01",
   "archived_on": "2026-12-02",
   "jurisdiction": "US",
