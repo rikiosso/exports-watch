@@ -1,5 +1,49 @@
 [
  {
+  "action_date": "2026-12-04",
+  "archived_on": "2026-12-04",
+  "jurisdiction": "US",
+  "change_type": "Rule change",
+  "id": "note-a1d402ba705448c5",
+  "headline": "BIS renews one-year temporary denial order against Siberian Airlines (S7 Airlines), Russia",
+  "what_changed": "BIS granted the Office of Export Enforcement's request to renew the temporary denial order issued on December 3, 2025 against Siberian Airlines d/b/a S7 Airlines [FR Doc. 2026-24588, Preamble]. The order states that it remains in effect for one year [FR Doc. 2026-24588, Section IV]. The initial order of June 24, 2022 was issued for a period of 180 days [FR Doc. 2026-24588, Section I]. The order records findings that Siberian violated the Regulations and the TDO, that the violations were significant and deliberate, and that there is a likelihood of imminent violations [FR Doc. 2026-24588, Section III]. The stated basis for renewal for an extended period is a pattern of repeated, ongoing and/or continuous apparent violations of the EAR [FR Doc. 2026-24588, Section III]. BIS's evidence lists flights of 737-8LP aircraft classified under ECCN 9A991.b into, out of and within Russia, involving Uzbekistan, China, Thailand and Türkiye, on dates from September 14, 2026 to September 28, 2026 [FR Doc. 2026-24588, Section II.B]. The order bars Siberian from participating in any transaction involving any item subject to the EAR exported or to be exported from the United States, or in any other activity subject to the EAR [FR Doc. 2026-24588, Section IV, First]. The order also bars any person from exporting, reexporting or transferring (in-country) any item subject to the EAR to or on behalf of Siberian, and from the further acts listed in paragraphs A to E, except where directly related to safety of flight and authorized by BIS under Section 764.3(a)(2) [FR Doc. 2026-24588, Section IV, Second]. Persons related to Siberian by ownership, control, position of responsibility, affiliation or other connection may also be made subject to the order after notice and opportunity for comment under section 766.23 [FR Doc. 2026-24588, Section IV, Third].",
+  "who_is_affected": "Siberian Airlines d/b/a S7 Airlines, Russia, is the named respondent [FR Doc. 2026-24588, Section IV, First]. The order applies to Siberian's successors, assigns, agents and employees when acting for or on its behalf [FR Doc. 2026-24588, Section IV, First]. Any person, in the United States or abroad, is barred from the acts listed in Second A to E, including exporting, reexporting or transferring (in-country) items subject to the EAR to or on behalf of Siberian [FR Doc. 2026-24588, Section IV, Second]. The order states that it gives notice to companies and individuals in the United States and abroad to avoid dealing with Siberian in connection with export and reexport transactions involving items subject to the Regulations [FR Doc. 2026-24588, Section III]. Persons or entities related to Siberian by ownership, control, position of responsibility, affiliation or other connection may be added after notice and opportunity for comment [FR Doc. 2026-24588, Section IV, Third].",
+  "instruments": [
+   "Order Renewing Temporary Denial of Export Privileges, 91 FR 79648 (FR Doc. 2026-24588)",
+   "15 CFR 766.24 (temporary denial orders)",
+   "15 CFR 764.3(a)(2) (safety-of-flight authorization)",
+   "15 CFR 746.8 (Russia controls on aircraft and parts)",
+   "ECCN 9A991",
+   "Export Control Reform Act of 2018, 50 U.S.C. 4820(a)(5)"
+  ],
+  "effective_dates": [
+   "This Order is effective immediately and shall remain in effect for one year. [FR Doc. 2026-24588, Section IV]",
+   "Dated: December 1, 2026; published in the Federal Register on December 4, 2026 (Volume 91, Number 232) [FR Doc. 2026-24588]",
+   "Order renewed: TDO issued on December 3, 2025 [FR Doc. 2026-24588, Preamble]"
+  ],
+  "licence_posture": "Siberian may not apply for, obtain or use any license, license exception or export control document, except a license directly related to safety of flight [FR Doc. 2026-24588, Section IV, First, A]. The order's exceptions for transactions and activities are limited to those directly related to safety of flight and authorized by BIS pursuant to Section 764.3(a)(2) [FR Doc. 2026-24588, Section IV, First B-C and Second A-E]. The document states that BIS reviews export or reexport license applications for aircraft and parts specified in ECCN 9A991 destined for Russia under a policy of denial [FR Doc. 2026-24588, Section II.B]. The document states that aircraft registered in, owned or controlled by, or under charter or lease by Russia or a national of Russia are excluded from license exception AVS [FR Doc. 2026-24588, Section II.B]. The document states that all CCL items require export, reexport and transfer (in-country) licenses if destined for or within Russia or Belarus [FR Doc. 2026-24588, Section II.B n.6].",
+  "relevance_eu_exporters": "The order's Second paragraph applies to any person and covers the export, reexport and transfer (in-country) of items subject to the EAR to or on behalf of Siberian, and the servicing of any item of whatever origin owned or controlled by Siberian where the service involves an item subject to the EAR exported or to be exported from the United States [FR Doc. 2026-24588, Section IV, Second A and E]. The source does not mention EU persons, the foreign direct product rule, de minimis or transshipment provisions, so any other connection is indirect only.",
+  "action_items": [
+   "Screen counterparties and transactions for Siberian Airlines d/b/a S7 Airlines and for related persons, because the order states that companies and individuals should avoid dealing with Siberian in connection with items subject to the Regulations [FR Doc. 2026-24588, Section III].",
+   "Check any reexport, transfer (in-country) or servicing activity involving items subject to the EAR against the Second A-E prohibitions and the safety-of-flight exception requiring BIS authorization under Section 764.3(a)(2) [FR Doc. 2026-24588, Section IV, Second].",
+   "Track any later designation of related persons under section 766.23 [FR Doc. 2026-24588, Section IV, Third]."
+  ],
+  "confidence": "high",
+  "citations": [
+   {
+    "pinpoint": "FR Doc. 2026-24588, Preamble; Sections I-IV",
+    "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24588/order-renewing-temporary-denial-of-export-privileges-siberian-airlines-dba-s7-airlines-633104-russia"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": null,
+  "licence_impact": null,
+  "materiality": null
+ },
+ {
   "action_date": "2026-12-03",
   "archived_on": "2026-12-03",
   "jurisdiction": "US",
