@@ -1,5 +1,63 @@
 [
  {
+  "action_date": "2026-12-07",
+  "archived_on": "2026-12-05",
+  "jurisdiction": "US",
+  "change_type": "Rule change",
+  "id": "note-c898386d3d836a18",
+  "headline": "BIS renews Nordwind Airlines temporary denial order for one year; effective immediately",
+  "what_changed": "The Assistant Secretary of Commerce for Export Enforcement granted the Office of Export Enforcement's request to renew the temporary denial order issued against Nordwind Airlines on December 5, 2025 [FR Doc. 2026-24774, preamble]. The renewal runs for one year, whereas the initial order of June 24, 2022 ran for 180 days [FR Doc. 2026-24774, Section I; Section IV]. The stated basis for the extended period is that Nordwind has engaged in a pattern of repeated, ongoing and/or continuous apparent violations of the EAR [FR Doc. 2026-24774, preamble]. BIS's October 13, 2026 renewal request submitted evidence that Nordwind operated aircraft subject to the EAR and classified under ECCN 9A991.b on flights into and within Russia, in violation of the December 5, 2025 renewal order and/or the Regulations [FR Doc. 2026-24774, Section II.B]. The document tabulates flights dated October 2, 2026 to October 28, 2026 involving tail numbers RA-73313, RA-73317, RA-73314 and RA-73814 [FR Doc. 2026-24774, Section II.B]. The Assistant Secretary found that Nordwind violated the Regulations and the TDO, that the violations were significant and deliberate, and that there is a likelihood of imminent violations [FR Doc. 2026-24774, Section III]. The order bars Nordwind from participating in any transaction involving items subject to the EAR or any other activity subject to the EAR [FR Doc. 2026-24774, Section IV, First]. The order also prohibits any person from exporting, reexporting or transferring (in-country) items subject to the EAR to or on behalf of Nordwind, and from the other dealings listed in its Second paragraph [FR Doc. 2026-24774, Section IV, Second].",
+  "who_is_affected": "Nordwind Airlines, Leningradskaya Str., Building 25, Office 27.28, Khimki City, 141402, Russia, together with its successors, assigns, agents and employees when acting for or on its behalf, is subject to the denial of export privileges [FR Doc. 2026-24774, Section IV, First]. The Second paragraph of the order applies to \"any person\", and the document states that one purpose of the renewal is to give notice to companies and individuals in the United States and abroad that they should avoid dealing with Nordwind in transactions subject to the Regulations [FR Doc. 2026-24774, Section III; Section IV, Second]. Any other person related to Nordwind by ownership, control, position of responsibility, affiliation or other connection in the conduct of trade or business may also be made subject to the order after notice and opportunity for comment under section 766.23 of the EAR [FR Doc. 2026-24774, Section IV, Third].",
+  "instruments": [
+   "Order Renewing Temporary Denial of Export Privileges (Notice), 91 FR 79931, FR Doc. 2026-24774",
+   "15 CFR 766.24 (temporary denial orders)",
+   "Export Control Reform Act of 2018, 50 U.S.C. 4820(a)(5)"
+  ],
+  "effective_dates": [
+   "\"This Order is effective immediately and shall remain in effect for one year.\" [FR Doc. 2026-24774, Section IV]",
+   "Order dated December 3, 2026; Federal Register publication date December 7, 2026 [FR Doc. 2026-24774, Section IV]",
+   "Calendar expiry date: not stated in source"
+  ],
+  "licence_posture": "The document states that BIS will review export or reexport licence applications for aircraft and aircraft parts specified in ECCN 9A991 destined for Russia under a policy of denial [FR Doc. 2026-24774, Section II.B]. It states that a licence is required for the export, reexport or transfer (in-country) to Russia of any aircraft or aircraft parts specified in ECCN 9A991 [FR Doc. 2026-24774, Section II.B]. It states that aircraft registered in, owned or controlled by, or under charter or lease by Russia or a national of Russia are excluded from licence exception AVS [FR Doc. 2026-24774, Section II.B]. It states that all CCL items require export, reexport and transfer (in-country) licences if destined for or within Russia or Belarus [FR Doc. 2026-24774, Section II.B, n.6]. Under the order, Nordwind may not apply for, obtain or use any licence, licence exception or export control document, except a licence directly related to safety of flight [FR Doc. 2026-24774, Section IV, First.A]. Dealings with Nordwind in items subject to the EAR are prohibited except where directly related to safety of flight and authorized by BIS pursuant to Section 764.3(a)(2) of the Regulations [FR Doc. 2026-24774, Section IV, Second].",
+  "relevance_eu_exporters": "Indirect only. The source's only link is that the order's prohibitions extend to any person who exports, reexports or transfers (in-country) items subject to the EAR to or on behalf of Nordwind, or services items of whatever origin owned or controlled by Nordwind where the service involves the use of items subject to the EAR exported from the United States [FR Doc. 2026-24774, Section IV, Second]. The source does not mention EU persons or EU law.",
+  "action_items": [
+   "Check whether any transaction involves Nordwind Airlines, or a party acting on its behalf, and an item subject to the EAR; the order's prohibitions are set out in Section IV [FR Doc. 2026-24774, Section IV].",
+   "Note the safety-of-flight exception, which requires BIS authorization pursuant to Section 764.3(a)(2) [FR Doc. 2026-24774, Section IV, Second].",
+   "Monitor for any extension of the order to related persons under section 766.23 [FR Doc. 2026-24774, Section IV, Third].",
+   "Note the renewal mechanics: BIS may seek renewal by written request not later than 20 days before expiration, and opposition must be received not later than seven days before expiration [FR Doc. 2026-24774, Section IV]."
+  ],
+  "confidence": "high",
+  "citations": [
+   {
+    "pinpoint": "FR Doc. 2026-24774, preamble",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-24774, Section I",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-24774, Section II.B",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-24774, Section III",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-24774, Section IV",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": null,
+  "licence_impact": null,
+  "materiality": null
+ },
+ {
   "action_date": "2026-12-04",
   "archived_on": "2026-12-04",
   "jurisdiction": "US",
