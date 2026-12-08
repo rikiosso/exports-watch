@@ -3,6 +3,102 @@
   "action_date": "2026-12-08",
   "archived_on": "2026-12-08",
   "jurisdiction": "US",
+  "change_type": "Rule change",
+  "id": "note-6ebe06c1df838683",
+  "headline": "State Dept corrects INKSNA notice: full name and DOB added for Andrei Vladimirovich Gusev (Russian national)",
+  "what_changed": "The Department of State published a correction to its Federal Register notice of August 04, 2026 (FR Doc. 2026-15759, public notice 13090) on the imposition of nonproliferation measures, including a ban on U.S. Government procurement, under the Iran, North Korea, and Syria Nonproliferation Act (INKSNA) [FR Doc. 2026-24882, Summary]. The correction updates the identifying information for one of the sanctioned foreign persons [FR Doc. 2026-24882, Summary]. On page 49482, first column, of FR Doc. 2026-15759, the reference to \"Andrei Gusev (Russian national)\" is corrected to read \"Andrei Vladimirovich Gusev; DOB: January 08, 1980 (Russian national)\" [FR Doc. 2026-24882, Correction].",
+  "who_is_affected": "The correction concerns Andrei Vladimirovich Gusev, DOB January 08, 1980, a Russian national, who is identified as one of the sanctioned foreign persons in the August 04, 2026 notice [FR Doc. 2026-24882, Correction].",
+  "instruments": [
+   "Iran, North Korea, and Syria Nonproliferation Act (INKSNA) [FR Doc. 2026-24882, Summary]",
+   "Nonproliferation measures against foreign persons, including a ban on U.S. Government procurement (as referenced in the corrected notice) [FR Doc. 2026-24882, Summary]",
+   "Federal Register notice of correction, Public Notice 13183 [FR Doc. 2026-24882, header]"
+  ],
+  "effective_dates": [
+   "not stated in source"
+  ],
+  "licence_posture": "not stated in source",
+  "relevance_eu_exporters": "indirect only",
+  "action_items": [
+   "Compare the corrected identifier (Andrei Vladimirovich Gusev; DOB January 08, 1980; Russian national) with any screening records that hold the earlier entry \"Andrei Gusev (Russian national)\".",
+   "Consult the original notice, FR Doc. 2026-15759 at page 49482, for the measures imposed and the other persons named. Those details are not in the correction text."
+  ],
+  "confidence": "medium",
+  "citations": [
+   {
+    "pinpoint": "FR Doc. 2026-24882, Summary",
+    "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24882/imposition-of-nonproliferation-measures-against-foreign-persons-including-a-ban-on-us-government"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-24882, Correction",
+    "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24882/imposition-of-nonproliferation-measures-against-foreign-persons-including-a-ban-on-us-government"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": null,
+  "licence_impact": null,
+  "materiality": null
+ },
+ {
+  "action_date": "2026-12-08",
+  "archived_on": "2026-12-08",
+  "jurisdiction": "US",
+  "change_type": "List change",
+  "id": "note-2410960a0a4cc33c",
+  "headline": "SDN list delta: 35 additions, 2 removals; visible additions under IRAN-EO13902 and SDGT",
+  "what_changed": "The batch for the Specially Designated Nationals (SDN) - Treasury Department list records 35 additions and 2 removals, and separately 3591 existing entries were updated without listing or delisting [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-eb8de469a8424da0]. Of the 35 additions, 25 are visible in the digest and 10 are truncated from it [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-eb8de469a8424da0]. 3NOD DIGITAL HONG KONG LIMITED, listed under RUSSIA-EO14024, was removed [CSL:Specially Designated Nationals (SDN) - Treasury Department:49498]. DISTRIBUIDORA Y COMERCIALIZADORA ATAF, listed under ILLICIT-DRUGS-EO14059 and SDGT, was removed [CSL:Specially Designated Nationals (SDN) - Treasury Department:58739].",
+  "who_is_affected": "Among the 25 visible additions, 18 carry the program IRAN-EO13902 and 7 carry the program SDGT [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-eb8de469a8424da0]. The visible additions include both entities and individuals, for example NAEMA TRADING LP (IRAN-EO13902) [CSL:Specially Designated Nationals (SDN) - Treasury Department:59351]. They also include HAMED, Karim Mohamed Osman (SDGT) [CSL:Specially Designated Nationals (SDN) - Treasury Department:59338]. The names and programs of the 10 truncated additions are not stated in source [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-eb8de469a8424da0]. The two removed entries are 3NOD DIGITAL HONG KONG LIMITED and DISTRIBUIDORA Y COMERCIALIZADORA ATAF [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-eb8de469a8424da0].",
+  "instruments": [
+   "Specially Designated Nationals (SDN) list, Treasury Department (restricted-party list delta)",
+   "Programs shown in the digest: IRAN-EO13902, SDGT, RUSSIA-EO14024 (removal), ILLICIT-DRUGS-EO14059 (removal)"
+  ],
+  "effective_dates": [
+   "not stated in source"
+  ],
+  "licence_posture": "The digest does not state any licence posture, licence exception or licensing policy for the added or removed entries [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-eb8de469a8424da0].",
+  "relevance_eu_exporters": "indirect only",
+  "action_items": [
+   "Retrieve the full set of 35 additions from the event record, since 10 are truncated from the digest.",
+   "Screen counterparties, vessels' managers and intermediaries against the added entity IDs (for example 59310 to 59357 in the visible set) and the two removed IDs (49498, 58739).",
+   "Confirm effective dates and any Federal Register reference from the originating Treasury notice, as the digest shows FR as '-' for all entries."
+  ],
+  "confidence": "medium",
+  "citations": [
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-eb8de469a8424da0]",
+    "url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:59351]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59351"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:59338]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59338"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:49498]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=49498"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:58739]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=58739"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": null,
+  "licence_impact": null,
+  "materiality": null
+ },
+ {
+  "action_date": "2026-12-08",
+  "archived_on": "2026-12-08",
+  "jurisdiction": "US",
   "change_type": "List change",
   "id": "note-950d82b36b70fe05",
   "headline": "SDN list (Treasury Department): 63 entries removed in one batch",
