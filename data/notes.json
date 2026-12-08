@@ -1,5 +1,70 @@
 [
  {
+  "action_date": "2026-12-08",
+  "archived_on": "2026-12-08",
+  "jurisdiction": "US",
+  "change_type": "List change",
+  "id": "note-950d82b36b70fe05",
+  "headline": "SDN list (Treasury Department): 63 entries removed in one batch",
+  "what_changed": "The batch records 63 removals from the Specially Designated Nationals (SDN) - Treasury Department list [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-ca32926e16eb9d63]. The 25 removals visible in the digest carry the programme tags SDGT, SDNTK, SDNT, BALKANS, NICARAGUA and IRAN-EO13902 [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-ca32926e16eb9d63]. The other 38 removals are truncated from the digest, so their identities and programmes are not stated in source [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-ca32926e16eb9d63]. No Federal Register reference is given for any visible removal, and no reason for removal is stated [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-ca32926e16eb9d63]. The batch also contains 3844 updates to existing entries, with no listing or delisting [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-ca32926e16eb9d63].",
+  "who_is_affected": "The 63 persons and entities in this batch are recorded as removed from the SDN list [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-ca32926e16eb9d63]. DIVINE POWER, tagged SDGT, is one visible removal [CSL:Specially Designated Nationals (SDN) - Treasury Department:50101]. ZARIC Simo, tagged BALKANS, is one visible removal [CSL:Specially Designated Nationals (SDN) - Treasury Department:7814]. HADZIHASANOVIC Enver, tagged BALKANS, is one visible removal [CSL:Specially Designated Nationals (SDN) - Treasury Department:7688]. KURDOS, tagged IRAN-EO13902, is one visible removal [CSL:Specially Designated Nationals (SDN) - Treasury Department:56549]. OQUIST KELLEY Paul Herbert, tagged NICARAGUA, is one visible removal [CSL:Specially Designated Nationals (SDN) - Treasury Department:29670]. BELTRAN LEYVA Marcos Arturo, tagged SDNTK, is one visible removal [CSL:Specially Designated Nationals (SDN) - Treasury Department:10899]. GOMEZ MARIN LTDA, tagged SDNT, is one visible removal [CSL:Specially Designated Nationals (SDN) - Treasury Department:10003].",
+  "instruments": [
+   "Specially Designated Nationals (SDN) list - Treasury Department (Consolidated Screening List delta)"
+  ],
+  "effective_dates": [
+   "not stated in source"
+  ],
+  "licence_posture": "The source states no licensing requirement, licence exception or licensing policy for these removals [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-ca32926e16eb9d63].",
+  "relevance_eu_exporters": "indirect only",
+  "action_items": [
+   "Retrieve the full set of 63 removed entries from the event record, because 38 are truncated from this digest.",
+   "Compare the removed entity_ids with internal screening records and counterparty files.",
+   "Obtain the underlying Treasury notice for the removals, because no Federal Register reference is given in the source."
+  ],
+  "confidence": "medium",
+  "citations": [
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-ca32926e16eb9d63]",
+    "url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:50101]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=50101"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:7814]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7814"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:7688]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=7688"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:56549]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56549"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:29670]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=29670"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:10899]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=10899"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:10003]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=10003"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": null,
+  "licence_impact": null,
+  "materiality": null
+ },
+ {
   "action_date": "2026-12-07",
   "archived_on": "2026-12-05",
   "jurisdiction": "US",
