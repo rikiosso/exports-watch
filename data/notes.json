@@ -1,5 +1,68 @@
 [
  {
+  "action_date": "2026-12-10",
+  "archived_on": "2026-12-10",
+  "jurisdiction": "US",
+  "change_type": "List change",
+  "id": "note-5c02f036e05e167c",
+  "headline": "Treasury SDN list adds 33 entries; the 25 itemised carry ILLICIT-DRUGS-EO14059 and SDGT program tags",
+  "what_changed": "The delta counts for this batch show 33 additions to the Specially Designated Nationals (SDN) list and no other listing or delisting counts [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-853e76a3229543ea]. Of the 33, 25 are itemised in the digest and each is tagged with the programs ILLICIT-DRUGS-EO14059 and SDGT; the remaining 8 additions are truncated from the digest, so their names and programs are not stated in source [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-853e76a3229543ea]. The FR field is '-' for every itemised entry, so no Federal Register citation is given [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-853e76a3229543ea]. Separately, 3903 existing entries received identifier or field edits without listing or delisting [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-853e76a3229543ea].",
+  "who_is_affected": "The itemised additions are 25 named parties; examples are ISIORDIA MARQUEZ, Jorge Luis (59210), GUTIERREZ AGUIRRE, Susana (58877), VACACIONES VG, S.A. DE C.V. (59003), GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V. (59194), CUSTODIA REVENUE (58998) and CENTRO CAMBIARIO TIO SAM S.A. DE C.V. (59192) [CSL:Specially Designated Nationals (SDN) - Treasury Department:59210] [CSL:Specially Designated Nationals (SDN) - Treasury Department:58877] [CSL:Specially Designated Nationals (SDN) - Treasury Department:59003] [CSL:Specially Designated Nationals (SDN) - Treasury Department:59194] [CSL:Specially Designated Nationals (SDN) - Treasury Department:58998] [CSL:Specially Designated Nationals (SDN) - Treasury Department:59192]. The source gives only a name, programs and an FR field for each entry and does not state whether an entry is a natural person or an entity [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-853e76a3229543ea]. The identities of the 8 truncated additions are not stated in source [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-853e76a3229543ea].",
+  "instruments": [
+   "Specially Designated Nationals (SDN) list (Treasury Department), batch snap-853e76a3229543ea",
+   "Program tag: ILLICIT-DRUGS-EO14059",
+   "Program tag: SDGT"
+  ],
+  "effective_dates": [
+   "not stated in source"
+  ],
+  "licence_posture": "The source states no licensing policy, general licence, or licence exception for these additions [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-853e76a3229543ea]. Licence posture: not stated in source [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-853e76a3229543ea].",
+  "relevance_eu_exporters": "indirect only. The source contains no extraterritorial mechanism (for example a foreign direct product rule, de minimis provision or transshipment provision) and no EU nexus; it consists only of list entries and program tags.",
+  "action_items": [
+   "Screen counterparties against the 25 itemised additions (entity_ids 58877, 58994, 58995, 58998, 59000, 59001, 59002, 59003, 59191, 59192, 59194, 59195, 59197, 59198, 59199, 59200, 59201, 59202, 59204, 59205, 59206, 59207, 59208, 59210, 59211).",
+   "Retrieve the 8 additions truncated from this digest from the full event record before completing screening.",
+   "Obtain the underlying Treasury notice or Federal Register publication, since none is cited in the source, to confirm effective dates and any licensing terms."
+  ],
+  "confidence": "medium",
+  "citations": [
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-853e76a3229543ea]",
+    "url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:59210]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59210"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:58877]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=58877"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:59003]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59003"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:59194]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59194"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:58998]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=58998"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:59192]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59192"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": null,
+  "licence_impact": null,
+  "materiality": null
+ },
+ {
   "action_date": "2026-12-08",
   "archived_on": "2026-12-08",
   "jurisdiction": "US",
