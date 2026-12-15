@@ -1,5 +1,83 @@
 [
  {
+  "action_date": "2026-12-15",
+  "archived_on": "2026-12-15",
+  "jurisdiction": "US",
+  "change_type": "Rule change",
+  "id": "note-8246e466bfb7ec4b",
+  "headline": "BIS IFR: worldwide RS licence on quantum/semiconductor items; effective 15 Dec 2026",
+  "what_changed": "BIS is implementing a worldwide licensing requirement on large-scale helium refrigeration systems, Cryo-ECAD software, ultra stable resonator cavities, and backside power delivery (BSPD) software and technology [FR Doc. 2026-25447, Summary]. The interim final rule adds four new ECCNs and revises four existing ECCNs on the CCL [FR Doc. 2026-25447, Summary]. The new ECCNs are 3A004 (closed-loop helium refrigeration at or above 1,500 W at 4.5 K, and specially designed components), 3D007 (BSPD ECAD software), 3D008 (cryogenic CMOS ECAD software) and 3E005 (BSPD technology) [FR Doc. 2026-25447, Part III.A, III.B, III.D; Supp. No. 1 to Part 774]. New paragraphs are added to 6A004 (.a.5), 6A005 (.d.7 and .e.4) and 6C004 (.g), and 3E001 and 6E001 are revised [FR Doc. 2026-25447, Part III.C; Supp. No. 1 to Part 774]. 3D006 is also listed as revised, and the ECAD definition moves from 3D006 to 15 CFR 772.1 as a global definition [FR Doc. 2026-25447, Part III; Sec. 772.1]. The licence requirement is implemented through a new Regional Stability (RS) reason for control at 15 CFR 742.6(a)(15), alongside AT Column 1 controls [FR Doc. 2026-25447, Part II; Sec. 742.6(a)(15)]. BIS states the RS control ensures these items are considered critical technologies for CFIUS purposes under 50 U.S.C. 4565(a)(6)(A)(ii) [FR Doc. 2026-25447, Part I]. The regulatory text of new 740.2(a)(27) lists 3D006 among the covered ECCNs, but the preamble list of items added or revised does not name 3D006 [FR Doc. 2026-25447, Part II; Sec. 740.2(a)(27)]. The rule is significant under E.O. 12866 and BIS expects about 100 additional licence applications annually [FR Doc. 2026-25447, Rulemaking Requirements, items 1-2].",
+  "who_is_affected": "Persons who export, reexport, or transfer (in-country) items in the listed ECCNs to any destination worldwide need a licence unless a permitted licence exception applies [FR Doc. 2026-25447, Sec. 742.6(a)(15)]. The affected items are 3A004, 3D007, 3D008, 3E001 (for commodities controlled by 3A004), 3E005, 6A004.a.5, 6A005.d.7 and .e.4, 6C004.g, and 6E001 (for commodities controlled by 6A004.a.5, 6A005.d.7 and .e.4, and 6C004.g) [FR Doc. 2026-25447, Part II]. Deemed exports and deemed reexports are covered only for foreign persons whose most recent citizenship or permanent residency is a destination in Country Group D:1 or D:5 [FR Doc. 2026-25447, Sec. 742.6(a)(15)]. The BSPD controls apply to software and technology for developing and producing ICs using BSPD and do not change the scope of controls on ICs produced using BSPD [FR Doc. 2026-25447, Part III.D]. Parties handling BSPD-produced ICs are directed to determine whether the ICs are described in product group A ECCNs, or to submit a commodity classification request under Sec. 748.3 [FR Doc. 2026-25447, Part III.D].",
+  "instruments": [
+   "15 CFR 742.6(a)(15) and (b)(16) (new RS control and review policy)",
+   "15 CFR 740.2(a)(27) (licence exception restriction)",
+   "15 CFR 772.1 (new ECAD definition)",
+   "15 CFR Part 774, Supp. No. 1 (new ECCNs 3A004, 3D007, 3D008, 3E005; revised 3D006, 3E001, 6A004, 6A005, 6C004, 6E001)",
+   "15 CFR Part 736, Supp. No. 1, General Order No. 6 paragraph (f)(3) (quantum deemed export general licence)",
+   "FR Doc. 2026-25447 (91 FR 82664), RIN 0694-AK17, Docket No. 260918-0010"
+  ],
+  "effective_dates": [
+   "Rule effective December 15, 2026 [FR Doc. 2026-25447, DATES]",
+   "Comments due no later than February 16, 2027 [FR Doc. 2026-25447, DATES]",
+   "Savings clause: shipments en route aboard a carrier on December 15, 2026 under actual orders may proceed under previous eligibility if completed no later than January 14, 2027 [FR Doc. 2026-25447, Savings Clause]"
+  ],
+  "licence_posture": "Applications for export, reexport, or transfer (in-country) of the items are reviewed case by case to determine whether the transaction is contrary to U.S. national security or foreign policy interests [FR Doc. 2026-25447, Sec. 742.6(b)(16)]. No licence exception is available other than License Exception GOV (limited to Sec. 740.11(b)) and License Exception STA under Sec. 740.20(c)(1) [FR Doc. 2026-25447, Sec. 740.2(a)(27)]. STA eligibility is stated for destinations in Country Group A:5 [FR Doc. 2026-25447, Part I]. STA may not be used for technology in 6E001 to Country Group A:6 destinations, and 3E001 technology for 3A004 commodities is marked TSR N/A [FR Doc. 2026-25447, Supp. No. 1 to Part 774, ECCNs 6E001 and 3E001]. Deemed exports and deemed reexports are excluded from the licence requirement unless to persons whose citizenship or permanent residency is in D:1 or D:5 [FR Doc. 2026-25447, Sec. 742.6(a)(15)]. General Order No. 6 paragraph (f)(3) is revised to include 3D008, 3E001 (for 3A004 commodities) and 6E001 (for the 6A004.a.5, 6A005.d.7, .e.4 and 6C004.g commodities) for deemed exports to D:1/D:5 nationals who are not prohibited persons under Part 744 [FR Doc. 2026-25447, Supp. No. 1 to Part 736, para. (f)(3)].",
+  "relevance_eu_exporters": "The source does not mention the EU or any EU Member State. The only mechanisms in the source that could reach non-U.S. parties are the licence requirement on reexport and transfer (in-country) of items subject to the EAR, and STA eligibility for Country Group A:5 destinations [FR Doc. 2026-25447, Sec. 742.6(a)(15); Part I]. The source does not state which countries are in Country Group A:5. It does not state de minimis or foreign direct product rule provisions for these items. Beyond the reexport and transfer mechanism, relevance is indirect only [FR Doc. 2026-25447, Part II].",
+  "action_items": [
+   "Classify products, software and technology against new ECCNs 3A004, 3D007, 3D008, 3E005 and revised 3E001, 6A004, 6A005, 6C004, 6E001 [FR Doc. 2026-25447, Part III].",
+   "For ICs produced using BSPD, self-classify against product group A ECCNs or submit a commodity classification request under Sec. 748.3 [FR Doc. 2026-25447, Part III.D].",
+   "Review shipments en route on December 15, 2026 against the savings clause deadline of January 14, 2027 [FR Doc. 2026-25447, Savings Clause].",
+   "Review deemed export and reexport exposure by citizenship or permanent residency (D:1/D:5) and General Order No. 6 conditions [FR Doc. 2026-25447, Sec. 742.6(a)(15); Supp. No. 1 to Part 736].",
+   "Consider comments to BIS (regulations.gov ID BIS-2026-0265, RIN 0694-AK17) on ECCN scope and clarity, foreign availability, the impact of the worldwide licence requirement and STA, and global control steps, by February 16, 2027 [FR Doc. 2026-25447, DATES; ADDRESSES; Part I]."
+  ],
+  "confidence": "high",
+  "citations": [
+   {
+    "pinpoint": "FR Doc. 2026-25447, Summary and DATES",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25447, Part I (Background)",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25447, Part II (License Requirements, Reasons for Control, and Authorizations)",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25447, Part III (Revisions to the CCL) and Supp. No. 1 to Part 774",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25447, Sec. 742.6(a)(15) and (b)(16)",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25447, Sec. 740.2(a)(27)",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25447, Supp. No. 1 to Part 736, paragraph (f)(3)",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25447, Savings Clause",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25447, Rulemaking Requirements, items 1-2",
+    "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": null,
+  "licence_impact": null,
+  "materiality": null
+ },
+ {
   "action_date": "2026-12-10",
   "archived_on": "2026-12-10",
   "jurisdiction": "US",

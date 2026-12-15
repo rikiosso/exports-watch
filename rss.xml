@@ -5,6 +5,13 @@
   <link>https://watch.osso.global/</link>
   <description>US and EU export-control changes, machine-detected, system-drafted and cited to primary sources. Not legal advice.</description>
   <item>
+    <title>BIS IFR: worldwide RS licence on quantum/semiconductor items; effective 15 Dec 2026</title>
+    <link>https://watch.osso.global/notes/note-8246e466bfb7ec4b.html</link>
+    <guid isPermaLink="true">https://watch.osso.global/notes/note-8246e466bfb7ec4b.html</guid>
+    <pubDate>Tue, 15 Dec 2026 14:06:39 +0000</pubDate>
+    <description>BIS is implementing a worldwide licensing requirement on large-scale helium refrigeration systems, Cryo-ECAD software, ultra stable resonator cavities, and backside power delivery (BSPD) software and technology [FR Doc. 2026-25447, Summary]. The interim final rule adds four new ECCNs and revises four existing ECCNs on the CCL [FR Doc. 2026-25447, Summary]. The new ECCNs are 3A004 (closed-loop helium refrigeration at or above 1,500 W at 4.5 K, and specially designed components), 3D007 (BSPD ECAD software), 3D008 (cryogenic CMOS ECAD software) and 3E005 (BSPD technology) [FR Doc. 2026-25447, Part III.A, III.B, III.D; Supp. No. 1 to Part 774]. New paragraphs are added to 6A004 (.a.5), 6A005 (.d.7 and .e.4) and 6C004 (.g), and 3E001 and 6E001 are revised [FR Doc. 2026-25447, Part III.C; Supp. No. 1 to Part 774]. 3D006 is also listed as revised, and the ECAD definition moves from 3D006 to 15 CFR 772.1 as a global definition [FR Doc. 2026-25447, Part III; Sec. 772.1]. The licence requirement is implemented through a new Regional Stability (RS) reason for control at 15 CFR 742.6(a)(15), alongside AT Column 1 controls [FR Doc. 2026-25447, Part II; Sec. 742.6(a)(15)]. BIS states the RS control ensures these items are considered critical technologies for CFIUS purposes under 50 U.S.C. 4565(a)(6)(A)(ii) [FR Doc. 2026-25447, Part I]. The regulatory text of new 740.2(a)(27) lists 3D006 among the covered ECCNs, but the preamble list of items added or revised does not name 3D006 [FR Doc. 2026-25447, Part II; Sec. 740.2(a)(27)]. The rule is significant under E.O. 12866 and BIS expects about 100 additional licence applications annually [FR Doc. 2026-25447, Rulemaking Requirements, items 1-2].</description>
+  </item>
+  <item>
     <title>US Treasury SDN list: two entries added under SDGT program (entity IDs 59361, 59360)</title>
     <link>https://watch.osso.global/notes/note-8388e0805fb63e2c.html</link>
     <guid isPermaLink="true">https://watch.osso.global/notes/note-8388e0805fb63e2c.html</guid>
