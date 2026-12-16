@@ -1,5 +1,73 @@
 [
  {
+  "action_date": "2026-12-16",
+  "archived_on": "2026-12-16",
+  "jurisdiction": "US",
+  "change_type": "List change",
+  "id": "note-e001d93c27855058",
+  "headline": "Eight entries added to the OFAC SDN list under program tag CYBER4",
+  "what_changed": "Eight entries were added to the Specially Designated Nationals (SDN) list of the Treasury Department, each tagged under program CYBER4 [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-fac5bb86d5b52f52]. The added entries are LAOS MOBILE COMMUNICATIONS SOLE CO LTD (59396), SOPHAT, Ban (59323), LEAP SOMNANG SECURITY CO., LTD. (59321), KIMLEAP, Phat (59327), SECURITY RESPONSE CAMBODIA CO., LTD. (59331), DARA SECURITY SERVICE CO., LTD. (59363), BEST CAMBODIA SECURITY SERVICE CO., LTD. (59336) and ZD SECURITY CO., LTD. (59362) [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-fac5bb86d5b52f52]. The batch also records 2,542 updates to existing entries, described as identifier or field edits with no listing or delisting [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-fac5bb86d5b52f52].",
+  "who_is_affected": "Six of the added parties are listed under company-style names: LAOS MOBILE COMMUNICATIONS SOLE CO LTD, LEAP SOMNANG SECURITY CO., LTD., SECURITY RESPONSE CAMBODIA CO., LTD., DARA SECURITY SERVICE CO., LTD., BEST CAMBODIA SECURITY SERVICE CO., LTD. and ZD SECURITY CO., LTD. [CSL:Specially Designated Nationals (SDN) - Treasury Department:59396] [CSL:Specially Designated Nationals (SDN) - Treasury Department:59321] [CSL:Specially Designated Nationals (SDN) - Treasury Department:59331] [CSL:Specially Designated Nationals (SDN) - Treasury Department:59363] [CSL:Specially Designated Nationals (SDN) - Treasury Department:59336] [CSL:Specially Designated Nationals (SDN) - Treasury Department:59362]. Two added entries, SOPHAT, Ban and KIMLEAP, Phat, are listed in surname-first name format; entry type, nationality and address are not stated in source [CSL:Specially Designated Nationals (SDN) - Treasury Department:59323] [CSL:Specially Designated Nationals (SDN) - Treasury Department:59327].",
+  "instruments": [
+   "Specially Designated Nationals (SDN) list, Treasury Department, program tag CYBER4"
+  ],
+  "effective_dates": [
+   "not stated in source"
+  ],
+  "licence_posture": "The source states only that the eight entries carry the program tag CYBER4 and gives no licensing policy, general licence or exception [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-fac5bb86d5b52f52].",
+  "relevance_eu_exporters": "indirect only",
+  "action_items": [
+   "Screen customer, supplier and counterparty records against the eight added entity_ids: 59396, 59323, 59321, 59327, 59331, 59363, 59336, 59362.",
+   "Consult the underlying Treasury designation notice for the CYBER4 program terms, effective date and any licences, because the source gives none of these."
+  ],
+  "confidence": "medium",
+  "citations": [
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-fac5bb86d5b52f52]",
+    "url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:59396]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59396"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:59323]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59323"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:59321]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59321"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:59327]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59327"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:59331]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59331"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:59363]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59363"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:59336]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59336"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:59362]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=59362"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": null,
+  "licence_impact": null,
+  "materiality": null
+ },
+ {
   "action_date": "2026-12-15",
   "archived_on": "2026-12-15",
   "jurisdiction": "US",
