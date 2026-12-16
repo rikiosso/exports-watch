@@ -4,6 +4,58 @@
   "archived_on": "2026-12-16",
   "jurisdiction": "US",
   "change_type": "List change",
+  "id": "note-d1d8006b3abb5fac",
+  "headline": "SDN list: 24 additions under ILLICIT-DRUGS-EO14059; 49 removals, 24 of them confirmed SDNTK",
+  "what_changed": "The SDN list batch records 24 additions and 49 removals [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-1ad4fbb39cbe8b2c]. All 24 added entries carry the program tag ILLICIT-DRUGS-EO14059, for example SMITH, Pedro Vincent and C6-JET [CSL:Specially Designated Nationals (SDN) - Treasury Department:56732] [CSL:Specially Designated Nationals (SDN) - Treasury Department:59352]. Program tags are visible for only 25 of the 49 removals: 24 carry SDNTK, for example TROLL PROPERTIES, INC. and WAKED HATUM, Nidal Ahmed [CSL:Specially Designated Nationals (SDN) - Treasury Department:19187] [CSL:Specially Designated Nationals (SDN) - Treasury Department:18940]. One visible removal, KIM, Myong Chol, carries DPRK3 [CSL:Specially Designated Nationals (SDN) - Treasury Department:40205]. The other 24 removals are truncated from the digest, so their program tags are not stated in source [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-1ad4fbb39cbe8b2c]. The batch also records 2937 updates to existing entries, with no listing or delisting [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-1ad4fbb39cbe8b2c].",
+  "who_is_affected": "The 24 added entries are a mix of individuals and named entities, including TOP NOTCH BUILDERS LIMITED and K.W. PAVING LTD. [CSL:Specially Designated Nationals (SDN) - Treasury Department:56528] [CSL:Specially Designated Nationals (SDN) - Treasury Department:59353]. Further added entities include BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED and COMPLETE CONSTRUCTION INVESTMENT AND DEVELOPMENT CO. LTD [CSL:Specially Designated Nationals (SDN) - Treasury Department:56533] [CSL:Specially Designated Nationals (SDN) - Treasury Department:56534]. Most of the 25 visible removals are named entities, including GRUPO WISA, S.A. and XZACT, INC.; the visible individuals are WAKED HATUM, Nidal Ahmed and KIM, Myong Chol [CSL:Specially Designated Nationals (SDN) - Treasury Department:18951] [CSL:Specially Designated Nationals (SDN) - Treasury Department:19155] [CSL:Specially Designated Nationals (SDN) - Treasury Department:18940] [CSL:Specially Designated Nationals (SDN) - Treasury Department:40205]. Nationality, location and sector of the listed parties are not stated in source [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-1ad4fbb39cbe8b2c].",
+  "instruments": [
+   "Specially Designated Nationals (SDN) list, Treasury Department",
+   "Program tag ILLICIT-DRUGS-EO14059 (all 24 additions)",
+   "Program tag SDNTK (24 visible removals)",
+   "Program tag DPRK3 (1 visible removal)"
+  ],
+  "effective_dates": [
+   "not stated in source"
+  ],
+  "licence_posture": "The source material contains no licensing terms, licence exceptions or presumptions for this batch, so licence posture is not stated in source [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-1ad4fbb39cbe8b2c].",
+  "relevance_eu_exporters": "indirect only",
+  "action_items": [
+   "Re-run restricted-party screening against the updated SDN list, covering the 24 added and 49 removed entries.",
+   "Retrieve the full removal set from the event record, since 24 removals are truncated from the digest and their program tags are not visible.",
+   "Check the list publisher's notice for effective dates and any licensing terms, since neither is stated in the digest."
+  ],
+  "confidence": "medium",
+  "citations": [
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-1ad4fbb39cbe8b2c]",
+    "url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:56732]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=56732"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:19187]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=19187"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:40205]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=40205"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": "not stated in source",
+  "licence_impact": "not stated in source",
+  "materiality": null
+ },
+ {
+  "action_date": "2026-12-16",
+  "archived_on": "2026-12-16",
+  "jurisdiction": "US",
+  "change_type": "List change",
   "id": "note-e001d93c27855058",
   "headline": "Eight entries added to the OFAC SDN list under program tag CYBER4",
   "what_changed": "Eight entries were added to the Specially Designated Nationals (SDN) list of the Treasury Department, each tagged under program CYBER4 [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-fac5bb86d5b52f52]. The added entries are LAOS MOBILE COMMUNICATIONS SOLE CO LTD (59396), SOPHAT, Ban (59323), LEAP SOMNANG SECURITY CO., LTD. (59321), KIMLEAP, Phat (59327), SECURITY RESPONSE CAMBODIA CO., LTD. (59331), DARA SECURITY SERVICE CO., LTD. (59363), BEST CAMBODIA SECURITY SERVICE CO., LTD. (59336) and ZD SECURITY CO., LTD. (59362) [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-fac5bb86d5b52f52]. The batch also records 2,542 updates to existing entries, described as identifier or field edits with no listing or delisting [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-fac5bb86d5b52f52].",
