@@ -1,5 +1,47 @@
 [
  {
+  "action_date": "2026-12-17",
+  "archived_on": "2026-12-17",
+  "jurisdiction": "US",
+  "change_type": "List change",
+  "id": "note-c162b60ddf523675",
+  "headline": "OFAC removes one Venezuela-program entry from the SDN list: Daniella Desiree Cabello Contreras",
+  "what_changed": "One entry was removed from the SDN list in this batch: CABELLO CONTRERAS, Daniella Desiree (entity_id 51269) [CSL:Specially Designated Nationals (SDN) - Treasury Department:51269]. The batch delta count shows one removal [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-ba6cb8b9e6779869]. In addition, 2445 existing entries received identifier or field edits without being listed or delisted [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-ba6cb8b9e6779869].",
+  "who_is_affected": "The removed entry is CABELLO CONTRERAS, Daniella Desiree, listed under the VENEZUELA program [CSL:Specially Designated Nationals (SDN) - Treasury Department:51269]. The source states no Federal Register reference for this entry [CSL:Specially Designated Nationals (SDN) - Treasury Department:51269].",
+  "instruments": [
+   "Specially Designated Nationals (SDN) list, U.S. Treasury Department (CSL snapshot snap-ba6cb8b9e6779869)",
+   "VENEZUELA sanctions program (as listed on entity 51269)"
+  ],
+  "effective_dates": [
+   "not stated in source"
+  ],
+  "licence_posture": "The source records a removal from the list but does not state any licensing terms, general licences, or licensing policy [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-ba6cb8b9e6779869]. The source does not state the basis or reason for the removal [CSL:Specially Designated Nationals (SDN) - Treasury Department:51269].",
+  "relevance_eu_exporters": "indirect only",
+  "action_items": [
+   "Check internal screening lists against the updated SDN snapshot so that entity_id 51269 is no longer treated as a listed party on the basis of this list.",
+   "Consider whether any holds or rejections made solely because of this SDN entry need review, taking into account any other applicable lists or restrictions.",
+   "Review the 2445 modified entries only if your screening depends on the changed identifier fields."
+  ],
+  "confidence": "medium",
+  "citations": [
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:51269]",
+    "url": "https://sanctionssearch.ofac.treas.gov/Details.aspx?id=51269"
+   },
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-ba6cb8b9e6779869]",
+    "url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": "not stated in source",
+  "licence_impact": "not stated in source",
+  "materiality": null
+ },
+ {
   "action_date": "2026-12-16",
   "archived_on": "2026-12-16",
   "jurisdiction": "US",
