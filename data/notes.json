@@ -1,5 +1,46 @@
 [
  {
+  "action_date": "2026-12-18",
+  "archived_on": "2026-12-18",
+  "jurisdiction": "US",
+  "change_type": "List change",
+  "id": "note-d9aaaf936c9ce012",
+  "headline": "OFAC SDN list delta: 33 additions (CUBA-EO14404, IRAN-EO13846, FTO/SDGT) and 15 removals (IRAN-EO13902)",
+  "what_changed": "The SDN list delta for this batch records 33 additions and 15 removals [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-e7d100f844cb7112]. Of the 33 additions, 25 are itemised in the digest and 8 are truncated from it, so the identities and programs of those 8 are not stated in source [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-e7d100f844cb7112]. The 25 itemised additions comprise 11 under CUBA-EO14404, 13 under IRAN-EO13846 and 1 under FTO and SDGT [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-e7d100f844cb7112]. All 15 removals carry the program tag IRAN-EO13902 [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-e7d100f844cb7112]. No Federal Register citation is given for any entry (FR: -) [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-e7d100f844cb7112]. Separately, 2399 existing entries were modified without listing or delisting [CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-e7d100f844cb7112].",
+  "who_is_affected": "Itemised additions under CUBA-EO14404: ESTRADA JIMENEZ, Leonor de los Dolores [CSL:Specially Designated Nationals (SDN) - Treasury Department:59370]; KHALIQ, Iltaph [CSL:Specially Designated Nationals (SDN) - Treasury Department:59367]; ROCA SANCHEZ, Gustavo Renan [CSL:Specially Designated Nationals (SDN) - Treasury Department:59364]; RECIO CARBAJAL, Roy Luis [CSL:Specially Designated Nationals (SDN) - Treasury Department:59366]; SOCIEDAD MERCANTIL ALBUS SA [CSL:Specially Designated Nationals (SDN) - Treasury Department:59376]; MULTISERF TRADE SA [CSL:Specially Designated Nationals (SDN) - Treasury Department:59369]; CENTRO INTERNACIONAL DE LA HABANA SA [CSL:Specially Designated Nationals (SDN) - Treasury Department:59373]; EMPRESA DE PRODUCCIONES MECANICAS FABRIC AGUILAR NORIEGA [CSL:Specially Designated Nationals (SDN) - Treasury Department:59375]; CONSULTORIA ECONOMICA CANEC SA [CSL:Specially Designated Nationals (SDN) - Treasury Department:59372]; SUMAI SA [CSL:Specially Designated Nationals (SDN) - Treasury Department:59377]; EMPRESA MECANICA DE TRANSFORMADO DEL ACERO [CSL:Specially Designated Nationals (SDN) - Treasury Department:59374]. Itemised additions under IRAN-EO13846: LAPSIA, Jayant Laxmichand [CSL:Specially Designated Nationals (SDN) - Treasury Department:59405]; LAPSIA, Harsh Jayant [CSL:Specially Designated Nationals (SDN) - Treasury Department:59404]; KRISHNAMURTHI, Gangaikondan Ramasubramaniyan [CSL:Specially Designated Nationals (SDN) - Treasury Department:59392]; GULYUVA, Kadir Fikret [CSL:Specially Designated Nationals (SDN) - Treasury Department:59411]; AGS PARAFIN SANAYI VE TICARET ANONIM SIRKETI [CSL:Specially Designated Nationals (SDN) - Treasury Department:59425]; AACEN SHIPPING AGENCIES PRIVATE LIMITED [CSL:Specially Designated Nationals (SDN) - Treasury Department:59391]; ARYA POLIMER NIKAN MEHR CO [CSL:Specially Designated Nationals (SDN) - Treasury Department:59409]; U M KHONA AND CO [CSL:Specially Designated Nationals (SDN) - Treasury Department:59403]; SONIC PETROKIMYA URUNLERI SANAYI VE DIS TICARET LIMITED SIRKETI [CSL:Specially Designated Nationals (SDN) - Treasury Department:59424]; SARMAYEH BONYAN FARAD COMPANY [CSL:Specially Designated Nationals (SDN) - Treasury Department:59407]; BHD DIS TICARET ANONIM SIRKETI [CSL:Specially Designated Nationals (SDN) - Treasury Department:59408]; GAS CONCEPT [CSL:Specially Designated Nationals (SDN) - Treasury Department:59423]; SALAM AND CO [CSL:Specially Designated Nationals (SDN) - Treasury Department:59427]. MANIAC MURDER CULT is added under the programs FTO and SDGT [CSL:Specially Designated Nationals (SDN) - Treasury Department:59397]. Removed entries, all tagged IRAN-EO13902: BIANCA [CSL:Specially Designated Nationals (SDN) - Treasury Department:55094]; TOPSAIL SHIPHOLDING INC. [CSL:Specially Designated Nationals (SDN) - Treasury Department:55091]; ADENA [CSL:Specially Designated Nationals (SDN) - Treasury Department:55084]; ODIAR MANAGEMENT S.A. [CSL:Specially Designated Nationals (SDN) - Treasury Department:55089]; TRYFO NAVIGATION INC. [CSL:Specially Designated Nationals (SDN) - Treasury Department:55085]; LILIANA [CSL:Specially Designated Nationals (SDN) - Treasury Department:55086]; ALEXANDRA [CSL:Specially Designated Nationals (SDN) - Treasury Department:55097]; DELFINA [CSL:Specially Designated Nationals (SDN) - Treasury Department:55092]; CAMILLA [CSL:Specially Designated Nationals (SDN) - Treasury Department:55090]; PANAREA MARINE S.A. [CSL:Specially Designated Nationals (SDN) - Treasury Department:55095]; KEELY SHIPTRADE LIMITED [CSL:Specially Designated Nationals (SDN) - Treasury Department:55093]; PAOLA [CSL:Specially Designated Nationals (SDN) - Treasury Department:55100]; BELLAGIO [CSL:Specially Designated Nationals (SDN) - Treasury Department:55098]; BABYLON NAVIGATION DMCC [CSL:Specially Designated Nationals (SDN) - Treasury Department:55083]; ROBERTA [CSL:Specially Designated Nationals (SDN) - Treasury Department:55096].",
+  "instruments": [
+   "CUBA-EO14404",
+   "IRAN-EO13846",
+   "IRAN-EO13902",
+   "FTO",
+   "SDGT"
+  ],
+  "effective_dates": [
+   "not stated in source"
+  ],
+  "licence_posture": "not stated in source",
+  "relevance_eu_exporters": "indirect only",
+  "action_items": [
+   "Screen counterparties against the updated SDN list, covering the 25 itemised additions and the 15 removals.",
+   "Obtain the full event record to identify the 8 additions truncated from the digest before concluding screening.",
+   "Consult the underlying OFAC notice for effective dates, licensing terms and any general licences, none of which are stated in the digest."
+  ],
+  "confidence": "medium",
+  "citations": [
+   {
+    "pinpoint": "[CSL:Specially Designated Nationals (SDN) - Treasury Department:snap-e7d100f844cb7112]",
+    "url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": null,
+  "licence_impact": null,
+  "materiality": null
+ },
+ {
   "action_date": "2026-12-17",
   "archived_on": "2026-12-17",
   "jurisdiction": "US",
