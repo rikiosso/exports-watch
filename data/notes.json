@@ -1,5 +1,122 @@
 [
  {
+  "action_date": "2026-12-21",
+  "archived_on": "2026-12-21",
+  "jurisdiction": "US",
+  "change_type": "Rule change",
+  "id": "note-fec975f48a7c0324",
+  "headline": "BIS Combined Space Reform IFR: new EAR controls for ex-USML space items; new License Exception CSA",
+  "what_changed": "BIS issued an interim final rule with request for comments that sets EAR controls for spacecraft and related items the Department of State removes from the USML through a complementary State IFR [FR Doc. 2026-25903, Summary]. The rule adds License Exception Commercial Space Activities (CSA) at 15 CFR 740.30, which authorizes exports, reexports and transfers (in-country) of items under ECCNs 9A004 and 9A515 that are directly related to, and entirely within the scope of, an eligible program [FR Doc. 2026-25903, 15 CFR 740.30(a)]. The eligible programs are the Artemis Programs (Lunar Gateway, the Orion spacecraft, the Extravehicular Activity and Human Surface Mobility Program, Moon Base), Mars Sample Return, Nancy Grace Roman Telescope, Space Reactor-1 Freedom, Lunar Reactor-1, Commercial Lunar Payloads Services (CLPS) and Commercial Low Earth Orbit Destinations (CLDP) [FR Doc. 2026-25903, 15 CFR 740.30(c)(1)(i)]. The Human Landing System is not included at this time, and the document states the list of programs is not static [FR Doc. 2026-25903, Summary]. License Exception CSA also covers manned spacecraft or sub-orbital craft under ECCNs 9A004 or 9A515, and their parts, components, accessories and attachments, for space tourism or support of fundamental research, subject to four conditions [FR Doc. 2026-25903, 15 CFR 740.30(c)(2)]. Those conditions are suborbital trajectories only, no transfer of registration, control or ownership to a foreign person, FAA or foreign-equivalent approval of destinations including planned diverts and contingencies, and no destination in Country Groups D:1, D:4 or D:5 [FR Doc. 2026-25903, 15 CFR 740.30(c)(2)(i)-(iv)]. The rule adds paragraph (g) to License Exception AVS (15 CFR 740.15) for temporary export and reexport of 9A515 and 9A004 spacecraft and related items to international waters or the territorial waters of any destination not in Country Group D:4 or D:5, for recovery by a United States person or an entity headquartered in Country Group A:5 and return to the United States or an A:5 destination [FR Doc. 2026-25903, 15 CFR 740.15(g)(1)]. Use of AVS paragraph (g) requires that the spacecraft be operated under an FAA licence or under Department of War or NASA authorization, and 'temporary' means no longer than 30 calendar days [FR Doc. 2026-25903, 15 CFR 740.15(g)(1)-(2)]. The rule adds a definition of 'international waters' that cross-refers to 15 CFR 30.1(c), revises the definitions of 'spacecraft', 'spacecraft bus' and 'sub-orbital craft', and replaces 'spacecraft payload' with 'spacecraft mission equipment' [FR Doc. 2026-25903, 15 CFR 772.1]. It revises Note 1 and adds Note 2 to 15 CFR 744.7(a) so that no EAR authorization is required for shipments to launch platforms, or recovery of spacecraft, in international waters where the platform or vessel is owned, controlled and operated only on behalf of United States persons, while any subsequent export or reexport must occur in accordance with the EAR [FR Doc. 2026-25903, 15 CFR 744.7]. The rule moves all .y paragraphs of ECCN 9A004 into ECCN 9A515.y, adds Note 7 to 9A004 pointing to 9A515.y, and applies the AT1 reason for control to all of ECCN 9A004 [FR Doc. 2026-25903, Part IV.C]. New ECCN 9A515.i controls electric (plasma/ion) thrusters and their associated power control systems at an input power of at least 15 kW and below 25 kW, or an individual thrust between 300 milli-Newtons and 1.0 Newton [FR Doc. 2026-25903, ECCN 9A515.i]. New ECCN 9A515.j controls control moment gyroscopes providing angular momentum below 10.0 N m sec or torque below 10.0 N m [FR Doc. 2026-25903, ECCN 9A515.j]. New ECCN 9A515.k controls separation systems, hold-downs and release mechanisms for spacecraft and spacecraft mission equipment, excluding those for 3U CubeSats or less, and carries an MT control [FR Doc. 2026-25903, Topic 35]. New ECCN 9A515.l controls spacecraft attitude determination and control systems providing geolocation accuracy greater than 1.0 meter from LEO/MEO or 15 meters from GEO/HEO [FR Doc. 2026-25903, ECCN 9A515.l]. ECCN 9A515.a.4 now covers spacecraft capable of performing rendezvous and proximity on-orbit services to other spacecraft or capturing, collecting and removing orbital debris, and new Note 2 defines orbital debris [FR Doc. 2026-25903, Topic 32]. ECCN 9A515.g.1 is revised to control space-qualified optics below stated light-collecting-area and X-ray thresholds [FR Doc. 2026-25903, ECCN 9A515.g]. BIS did not add proposed ECCN 9C515 and reserved paragraphs 9A515.m through .w [FR Doc. 2026-25903, Topic 44]. Landing leg assemblies move from ECCN 9A604.x to new 9A604.g under NS2 and RS2, with related new ECCNs 9D604.b and 9E604.b, new Note 2 to 9A604.x and expanded 9A604.y.1 [FR Doc. 2026-25903, Topic 55]. For ECCNs 9D001, 9D002, 9E001 and 9E002, the rule removes NS1 for items controlled by 9A004.s and 9A004.y, adds NS2 for 9A004.s, and adds an RS control for China, Russia or Venezuela for 9A004.y [FR Doc. 2026-25903, Topic 23]. The rule adds 9D001, 9D002, 9E001 and 9E002 software and technology for 9A004.r, .s or .y to the standards-related activity exclusion in 15 CFR 734.10(b)(1)(iv) [FR Doc. 2026-25903, 15 CFR 734.10]. It relocates Note 2 to ECCN 9E515 to new Note 3 at the start of Category 9 Product Group E, deletes the word 'preparation', and adds paragraph (ix) on training required to meet FAA or equivalent international regulations for human spaceflight [FR Doc. 2026-25903, Topics 50-52]. It populates ECCNs 9D515.c and 9E515.c, adds 9E515.i through .l, and adds Note 2 to ECCN 2B007 on rovers [FR Doc. 2026-25903, Part V.C-D]. It also amends 15 CFR 740.2(a)(5)(i) to add License Exception CSA, adds 15 CFR 740.30 to the recordkeeping list in 15 CFR 762.2(b), and revises 15 CFR 746.8(c)(2)(v) [FR Doc. 2026-25903, 15 CFR 740.2; 15 CFR 762.2; 15 CFR 746.8]. Comments are due to BIS no later than February 19, 2027 [FR Doc. 2026-25903, DATES].",
+  "who_is_affected": "Exporters, reexporters and transferors (in-country) of spacecraft, sub-orbital craft and related parts, components, accessories, attachments, software and technology classified under ECCNs 9A004, 9A515, 9D001, 9D002, 9D515, 9E001, 9E002 and 9E515 are affected [FR Doc. 2026-25903, Overview of CSR IFR]. Parties exporting items that the State IFR removes from the USML are affected because those items become subject to EAR licence requirements as of June 1, 2027 [FR Doc. 2026-25903, Overview of CSR IFR]. Contractors and suppliers supporting the listed NASA programs may use License Exception CSA, and the document gives as an example an export of an ECCN 9A515.x component to a space contractor in France producing a higher-level assembly for NASA's Lunar Gateway program [FR Doc. 2026-25903, Part V.A]. Operators in space tourism and fundamental research with manned sub-orbital craft are affected by License Exception CSA paragraph (c)(2) [FR Doc. 2026-25903, 15 CFR 740.30(c)(2)]. United States persons and entities headquartered in Country Group A:5 that recover spacecraft in international waters or foreign territorial waters are affected by License Exception AVS paragraph (g) [FR Doc. 2026-25903, 15 CFR 740.15(g)(1)]. Operators of launch platforms in international waters are affected by the revised Notes to 15 CFR 744.7(a) [FR Doc. 2026-25903, 15 CFR 744.7]. Participants in standards-related activities involving in-space habitat software and technology are affected by the revised 15 CFR 734.10(b)(1)(iv) [FR Doc. 2026-25903, 15 CFR 734.10]. The document states that international partner agencies, such as the European Space Agency, are not on the CSA programs list at this stage [FR Doc. 2026-25903, Topic 13]. BIS estimates the amendments will result in an additional 90 licence applications per year [FR Doc. 2026-25903, Overview of CSR IFR]. The document states that items used in amateur rocketry that are currently subject to the EAR remain subject to the EAR and that no new academic exception was created [FR Doc. 2026-25903, Topic 3].",
+  "instruments": [
+   "15 CFR Part 734 (§ 734.10(b)(1)(iv))",
+   "15 CFR Part 740 (§ 740.2, § 740.15(g) License Exception AVS, new § 740.30 License Exception CSA)",
+   "15 CFR Part 744 (§ 744.7 Notes 1 and 2)",
+   "15 CFR Part 746 (§ 746.8(c)(2)(v))",
+   "15 CFR Part 762 (§ 762.2(b))",
+   "15 CFR Part 772 (§ 772.1 definitions)",
+   "15 CFR Part 774 Supplement No. 1 (ECCNs 2B007, 9A004, 9A515, 9A604, 9D001, 9D002, 9D515, 9D604, 9E001, 9E002, 9E515, 9E604; Category 9 Product Group E Note 3)",
+   "Complementary State IFR, ITAR USML Categories IV and XV (1400-AE73), published separately and not in the source text provided"
+  ],
+  "effective_dates": [
+   "June 1, 2027 (rule effective date, except amendatory instruction 1)",
+   "December 21, 2026 (amendatory instruction 1)",
+   "February 19, 2027 (deadline for comments to BIS; not an effective date)"
+  ],
+  "licence_posture": "For items newly described on the CCL after removal from the USML, the document states a licence is required worldwide except the UK, Australia and Canada for rendezvous and proximity operations spacecraft (9A515.a.4), space-qualified optics (9A515.g), control moment gyros (9A515.j), separation mechanisms (9A515.k) and spacecraft control mechanisms (9A515.l) [FR Doc. 2026-25903, Table 1]. For electric thrusters (9A515.i) the document states 197 destinations, excluding Group A:1 [FR Doc. 2026-25903, Table 1]. The document states that licence requirements fall from 197 to 160 destinations (excluding Group A:1) for landing leg assemblies (9A604.g), for development and production software and technology for parts of in-space habitats (9A004.s), and for less sensitive software and technology under 9D515 and 9E515 [FR Doc. 2026-25903, Table 1]. For items moved from 9A515.x or 9A604.x to .y paragraphs, the document states a reduction to 8 destinations (Belarus, China, Cuba, Iran, North Korea, Russia, Syria and Venezuela) [FR Doc. 2026-25903, Table 1]. For 9D001 and 9D002 software for 9A004.y items, the document states destinations rise from 6 to 8 (adding China and Venezuela), and for 9E001 and 9E002 technology for 9A004.y items it states a fall from 197 to 8 destinations [FR Doc. 2026-25903, Table 1]. The document states that License Exception STA will generally authorize these items to or within 37 destinations in Country Group A:5, except where a missile technology control applies, for example for certain separation mechanisms in ECCN 9A515.k [FR Doc. 2026-25903, Table 1 footnote 1]. ECCN 9A515 states that STA paragraph (c)(1) may not be used for 9A515.a.1 through a.4, sub-orbital craft or 9A515.g unless BIS determines eligibility, and that STA paragraph (c)(2) may not be used for any 9A515 item [FR Doc. 2026-25903, ECCN 9A515 Special Conditions for STA]. The document states that 9A515.y items require a licence only for Country Groups E:1 and E:2 and for China, Russia and Venezuela, and that STA is not available to those destinations [FR Doc. 2026-25903, Topic 39]. Under License Exception CSA, no licence or other approval is required for in-scope items directly related to and entirely within an eligible program, subject to the exclusions in paragraph (b) [FR Doc. 2026-25903, 15 CFR 740.30(c)(1)]. The CSA exclusions are a proscribed person as a party, a licence requirement under a part 744 end-use or end-user control, offshore procurement arrangements or offshore production of 9x515 or 9A004 items, destinations in Country Groups D:1, D:4 or D:5, and radiation-tolerant hardware in ECCN 9A515.d or .e or related technology [FR Doc. 2026-25903, 15 CFR 740.30(b)(1)-(5)]. The document states that the rule makes a conforming change to 15 CFR 740.2 to authorize CSA for items controlled for missile technology reasons to destinations not in Country Groups D:4 or D:5 [FR Doc. 2026-25903, Topic 12]. The document states that programs not listed as CSA-eligible may still receive items under other license exceptions such as GOV and STA if the terms are met and 15 CFR 740.2 does not restrict their use [FR Doc. 2026-25903, Topic 13]. The document states that AVS paragraph (g) requires the spacecraft to be recovered from international waters or territorial waters other than those of a D:4 or D:5 country, with recordkeeping of identification, launch, entry and recovery dates [FR Doc. 2026-25903, 15 CFR 740.15(g)(3)-(4)]. The document states that BIS authorization must be obtained beforehand if the exporter knows before return from space that the spacecraft will enter the physical territory of any country, or D:4 or D:5 territorial waters, and the destination requires a licence under the EAR [FR Doc. 2026-25903, 15 CFR 740.15 Note 5 to paragraph (g)]. The document states that the licence requirement for China is statutorily mandated under section 1261 of the National Defense Authorization Act for Fiscal Year 2013 (Public Law 112-239) [FR Doc. 2026-25903, Table 1 footnote 3]. The document states that no replacement licence is required where an ECCN changes only to conform to an official CCL revision, under 15 CFR 750.7(c)(1)(viii) [FR Doc. 2026-25903, Topic 4]. The text provided does not state a licence review policy, such as a presumption of denial or case-by-case review, for the newly controlled items [FR Doc. 2026-25903, Overview of CSR IFR].",
+  "relevance_eu_exporters": "The mechanisms in the source that reach non-US parties are these. License Exception CSA covers reexports and transfers (in-country) as well as exports, and the document gives an example of an export to a space contractor in France supporting NASA's Lunar Gateway program [FR Doc. 2026-25903, Part V.A]. Table 1 states that newly CCL-controlled items such as 9A515.a.4, .g, .j, .k and .l require a licence worldwide except the UK, Australia and Canada [FR Doc. 2026-25903, Table 1]. License Exception STA is stated as generally available to or within 37 Country Group A:5 destinations [FR Doc. 2026-25903, Table 1 footnote 1]. The source does not list the members of A:5 and does not state which EU Member States fall in it. CSA excludes offshore production of 9x515 or 9A004 items and offshore procurement arrangements [FR Doc. 2026-25903, 15 CFR 740.30(b)(3)]. ECCN 9A604 Related Controls cross-refers to ECCN 0A919 on foreign-made military commodities incorporating more than a de minimis amount of US-origin 600 series content [FR Doc. 2026-25903, ECCN 9A604 Related Controls]. International partner agencies such as ESA are not on the CSA program list at this stage [FR Doc. 2026-25903, Topic 13]. The source states no foreign direct product rule mechanism for these items, and it does not otherwise address EU-specific effects.",
+  "action_items": [
+   "Check whether current classifications under ECCNs 9A004, 9A515, 9A604, 9D/9E 001, 002, 515 and 604 change, in particular items consolidated into 9A515.y or moved from .x to .y paragraphs",
+   "Identify items that the State IFR (not in the source text) removes from the USML and map them to new ECCNs 9A515.a.4, .g, .i, .j, .k and .l ahead of June 1, 2027",
+   "Assess whether transactions fit License Exception CSA (eligible program list, exclusions in 15 CFR 740.30(b), Country Groups D:1, D:4, D:5) or License Exception STA, noting the STA conditions in ECCN 9A515",
+   "Review recovery and launch operations in international waters against 15 CFR 744.7 Notes 1 and 2 and License Exception AVS paragraph (g), including the 30-day limit and recordkeeping",
+   "Consider submitting comments to BIS by February 19, 2027 via regulations.gov (docket BIS-2025-0587, RIN 0694-AJ87)"
+  ],
+  "confidence": "high",
+  "citations": [
+   {
+    "pinpoint": "FR Doc. 2026-25903, Summary",
+    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25903, DATES",
+    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25903, Table 1 and Table 2",
+    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25903, 15 CFR 740.30",
+    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25903, 15 CFR 740.15(g)",
+    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25903, 15 CFR 744.7",
+    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25903, 15 CFR 772.1",
+    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25903, Supplement No. 1 to Part 774, ECCNs 9A515, 9A004, 9A604, 9D001, 9D002, 9D515, 9E001, 9E002, 9E515",
+    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25903, Topics 4, 12, 13, 23, 32, 35, 39, 44, 55",
+    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": null,
+  "licence_impact": null,
+  "materiality": null
+ },
+ {
+  "action_date": "2026-12-18",
+  "archived_on": "2026-12-21",
+  "jurisdiction": "US",
+  "change_type": "List change",
+  "id": "note-9b2adbd8962907db",
+  "headline": "Entity List: Megaspeed International Sdn Bhd added, Pt Megaspeed International removed (91 FR 76149)",
+  "what_changed": "The Entity List batch tied to 91 FR 76149 adds one entry, Megaspeed International Sdn Bhd [CSL:Entity List (EL) - Bureau of Industry and Security:snap-e7d100f844cb7112]. The same batch removes one entry, Pt Megaspeed International, which is recorded with the same three Malaysian addresses as the added entry [CSL:Entity List (EL) - Bureau of Industry and Security:snap-e7d100f844cb7112]. Two entries already on the list were also edited, without listing or delisting [CSL:Entity List (EL) - Bureau of Industry and Security:snap-e7d100f844cb7112].",
+  "who_is_affected": "The added entity is Megaspeed International Sdn Bhd, with addresses in Johor, Klang (Selangor) and Johor Bahru, Malaysia [CSL:Entity List (EL) - Bureau of Industry and Security:snap-e7d100f844cb7112]. The removed entity is Pt Megaspeed International, recorded at the same three addresses [CSL:Entity List (EL) - Bureau of Industry and Security:snap-e7d100f844cb7112]. The source does not state an entity_id or programme for either entry [CSL:Entity List (EL) - Bureau of Industry and Security:snap-e7d100f844cb7112].",
+  "instruments": [
+   "Entity List (EL) - Bureau of Industry and Security",
+   "91 FR 76149"
+  ],
+  "effective_dates": [
+   "not stated in source"
+  ],
+  "licence_posture": "The source does not state a licence requirement, review policy or licence exception for the added or removed entries [CSL:Entity List (EL) - Bureau of Industry and Security:snap-e7d100f844cb7112].",
+  "relevance_eu_exporters": "indirect only",
+  "action_items": [
+   "Screen counterparties and addresses against the updated Entity List snapshot, including the three listed Malaysian addresses.",
+   "Consult the full text of 91 FR 76149 for the effective date, licence requirements and review policy, none of which appear in the source provided."
+  ],
+  "confidence": "medium",
+  "citations": [
+   {
+    "pinpoint": "[CSL:Entity List (EL) - Bureau of Industry and Security:snap-e7d100f844cb7112]",
+    "url": "https://www.federalregister.gov/citation/91-FR-76149"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": null,
+  "licence_impact": null,
+  "materiality": null
+ },
+ {
   "action_date": "2026-12-18",
   "archived_on": "2026-12-18",
   "jurisdiction": "US",
@@ -270,6 +387,75 @@
    {
     "pinpoint": "FR Doc. 2026-25447, Rulemaking Requirements, items 1-2",
     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": null,
+  "licence_impact": null,
+  "materiality": null
+ },
+ {
+  "action_date": "2026-12-10",
+  "archived_on": "2026-12-21",
+  "jurisdiction": "US",
+  "change_type": "Rule change",
+  "id": "note-4869703a5b77667a",
+  "headline": "BIS removes Syria from Country Groups E:1 and D:5, adds it to Group B; EAR99 items no longer need a licence",
+  "what_changed": "BIS removes Syria from Country Groups E:1 and D:5 and adds Syria to Country Group B [FR Doc. 2026-25027, Summary; Sec. I.B]. Section 746.9, which imposed license requirements on CCL items and on EAR99 items other than food and medicine, is removed in its entirety [FR Doc. 2026-25027, Sec. II.A.1]. Section 742.9 (Anti-terrorism: Syria) is removed, so items controlled only for anti-terrorism reasons may be exported or reexported to Syria without a license requirement under part 742 [FR Doc. 2026-25027, Sec. II.B.1]. License Exception Syria Peace and Prosperity (SPP) is removed, and EAR99 items may be exported or reexported on a No License Required basis provided no part 744 prohibited end use or end user is involved [FR Doc. 2026-25027, Sec. II.A.2]. Syria is removed from the destinations listed in License Exception Consumer Communications Devices (CCD), and items previously eligible may now be exported NLR [FR Doc. 2026-25027, Sec. II.A.3]. Syria is removed from the general restriction in §740.2(a)(6) on use of license exceptions for sanctioned destinations [FR Doc. 2026-25027, Sec. II.A.3]. References to Syria as a sanctioned destination are removed from License Exceptions TMP (§740.9) and AVS (§740.15) [FR Doc. 2026-25027, Sec. II.A.3]. Sections 740.3(b), 740.4 and 740.6(a) are revised so that Syria remains excluded from License Exceptions LVS, GBS and TSR [FR Doc. 2026-25027, Sec. II.A.3]. Removal from Country Group E:1 means the 25 percent de minimis rule applies in place of the 10 percent rule for reexports of foreign-made items incorporating controlled U.S.-origin content to Syria [FR Doc. 2026-25027, Sec. I.B; Sec. II.B.3]. Syria is added to computer tier 3 under §740.7(d)(1) and is no longer excluded from License Exception APP [FR Doc. 2026-25027, Sec. II.B.4]. The Syria row of the Commerce Country Chart no longer refers to §746.9 and now carries an \"X\" under CB 1, CB 2, CB 3, NP 1, NS 1, NS 2, MT 1, RS 1, RS 2, CC 1 and CC 3, and none under NP 2, FC 1, CC 2, AT 1 or AT 2 [FR Doc. 2026-25027, Sec. II.A.4; Supp. No. 1 to Part 738 amendatory text]. In supplement no. 1 to part 740 the \"X\" for Syria is deleted from Country Group D:5, while the entries for D:3 and D:4 remain [FR Doc. 2026-25027, Sec. II.D; Supp. No. 1 to Part 740 amendatory text]. The rule states that Syria was effectively removed from Country Group D:5 as of October 1, 2026, following the State Department's amendment of ITAR §126.1 [FR Doc. 2026-25027, Sec. II.D]. References to Syria are removed from ECCNs 1C350, 1C355 and 1C395 [FR Doc. 2026-25027, Sec. II.A.5]. Supplement no. 1 to part 742 is removed and supplement no. 2 to part 742 is revised and republished without Syria [FR Doc. 2026-25027, Sec. II.C.1; Sec. II.C.2]. The Syrian Military Intelligence Service is removed from §744.22(f)(2) [FR Doc. 2026-25027, Sec. II.C.3]. References to Syria are removed from part 750, from the part 772 definition of countries supporting international terrorism, from part 732, and from supplement no. 2 to part 748 [FR Doc. 2026-25027, Sec. II.A.5; Sec. II.B.5; Sec. II.C.4; Sec. II.C.5]. The rule builds on the September 2, 2025 final rule \"Relaxing Export Controls for Syria\" (90 FR 42315) [FR Doc. 2026-25027, Sec. I.B]. Two unrelated conforming changes add a reference to North Korea in §746.1(a)(1) and rename the Former Yugoslav Republic of Macedonia as North Macedonia in §740.7(d) [FR Doc. 2026-25027, Sec. II.E].",
+  "who_is_affected": "Exporters, reexporters and transferors (in-country) of EAR99 items to or within Syria no longer face a license requirement, unless a part 744 end-use or end-user control applies [FR Doc. 2026-25027, Sec. II.A.2]. Exporters of CCL items controlled only for anti-terrorism reasons no longer face a part 742 license requirement for Syria [FR Doc. 2026-25027, Sec. II.B.1]. Persons exporting or reexporting to Syria foreign-made items that incorporate controlled U.S.-origin content are affected by the change from the 10 percent to the 25 percent de minimis threshold [FR Doc. 2026-25027, Sec. II.B.3]. The rule states that a narrower scope of U.S.-origin items counts as controlled U.S.-origin content for Syria de minimis calculations because EAR99 items and items controlled only for AT1, NP2 or FC no longer require a license [FR Doc. 2026-25027, Sec. I.B]. Exporters of \"600 series\" and 9x515 items are affected because these items are no longer generally restricted from the use of license exceptions to Syria under §740.2(a)(12) [FR Doc. 2026-25027, Sec. I.B]. Applicants for licenses for advanced computing items to or within Syria remain subject to a license requirement under §742.6(a)(6)(iii) [FR Doc. 2026-25027, Sec. I.B]. Entities outside destination-based-license jurisdictions that are headquartered in Syria, or have an ultimate parent headquartered in Syria, are no longer subject to the §744.23 license requirement for advanced computing items, although other part 744 requirements may apply [FR Doc. 2026-25027, Sec. I.B]. Syrian nationals in the United States may be affected because certain deemed exports of technology or source code may now be authorized under License Exception TSU (§740.13) [FR Doc. 2026-25027, Sec. I.B]. Exporters and reexporters of items under ECCNs 1C350, 1C355 and 1C395 to Syria now determine license requirements from the ECCNs themselves (and, for 1C350, the Commerce Country Chart and part 742) rather than from part 746 [FR Doc. 2026-25027, Sec. II.A.5]. BIS estimates a reduction of 520 licenses, or 258 burden hours and $9,804 per year, under OMB control number 0694-0088 [FR Doc. 2026-25027, Rulemaking Requirements, para. 2].",
+  "instruments": [
+   "Final rule, 91 FR 80862 (10 December 2026), FR Doc. 2026-25027, Docket No. 261204-0003, RIN 0694-AK55",
+   "Amendments to 15 CFR parts 732, 734, 738, 740, 742, 744, 746, 748, 750, 772 and 774",
+   "Removal of EAR §742.9 and §746.9; removal of License Exception SPP",
+   "Revisions to Country Groups B, D and E (supp. no. 1 to part 740) and the Commerce Country Chart (supp. no. 1 to part 738)",
+   "Related instruments cited: September 2, 2025 BIS final rule (90 FR 42315); E.O. 14312 (90 FR 29395); DDTC ITAR final rule (91 FR 62313); State Department CBW Act waiver notice (91 FR 58740)"
+  ],
+  "effective_dates": [
+   "December 8, 2026 (rule effective date) [FR Doc. 2026-25027, DATES]",
+   "October 1, 2026 (date as of which the rule states Syria was effectively removed from Country Group D:5, following State Department action at 91 FR 62313) [FR Doc. 2026-25027, Sec. II.D]"
+  ],
+  "licence_posture": "Items designated EAR99 do not require a license for export or reexport to Syria unless they are controlled for another reason, such as a restricted end user or end use [FR Doc. 2026-25027, Summary]. Items controlled only for anti-terrorism reasons may be exported or reexported to Syria without a license requirement under part 742 [FR Doc. 2026-25027, Sec. II.B.1]. The NP2 license requirement does not apply to Syria because Syria is not identified in Country Group D:2, and the Firearms Convention license requirement does not apply because Syria is not a member of the Convention [FR Doc. 2026-25027, Sec. I.B]. Other CCL-based controls apply to Syria as to any other destination, and certain part 744 end-use and end-user controls may apply [FR Doc. 2026-25027, Sec. II.A.4]. Syria remains in Country Groups D:3 (Chemical and Biological) and D:4 (Missile Technology), and a license continues to be required for advanced computing items to or within Syria under §742.6(a)(6)(iii) [FR Doc. 2026-25027, Sec. I.B]. Applications for advanced computing items to or within Syria are no longer reviewed under the policies in §742.6(b)(10)(iii) [FR Doc. 2026-25027, Sec. I.B]. License Exceptions ACA (§740.8) and ACM (§740.28) are now available for advanced computing items destined to or within Syria if their terms and conditions are met and the §740.2 general restrictions do not apply [FR Doc. 2026-25027, Sec. I.B]. Syria remains ineligible for License Exceptions LVS (§740.3), GBS (§740.4) and TSR (§740.6) [FR Doc. 2026-25027, Sec. I.B]. \"600 series\" and 9x515 items are no longer generally restricted from the use of license exceptions to Syria under §740.2(a)(12), and the rule describes license review policies for \"600 series\" items and certain other EAR items as more permissive than the prior presumption of denial [FR Doc. 2026-25027, Sec. I.B]. The specific review policy now applied to \"600 series\" items is not stated in source [FR Doc. 2026-25027, Sec. I.B]. The mandatory EEI filing requirement in §758.1(b)(1) that applies to Country Group E:1 countries no longer applies to exports to Syria [FR Doc. 2026-25027, Sec. I.B].",
+  "relevance_eu_exporters": "The source connects to non-U.S. exporters through the de minimis provisions: for reexports and exports from abroad of foreign-made items incorporating controlled U.S.-origin content to Syria, the 25 percent de minimis rule replaces the 10 percent rule, and the set of U.S.-origin items counted as controlled content narrows [FR Doc. 2026-25027, Sec. I.B; Sec. II.B.3]. Reexports of items subject to the EAR to Syria are also covered by the removal of the §746.9 license requirement and by the removal of license requirements for EAR99 items and items controlled only for AT1, NP2 or FC [FR Doc. 2026-25027, Sec. I.B; Sec. II.A.1]. A license continues to be required for advanced computing items to or within Syria, and part 744 end-use and end-user controls remain applicable [FR Doc. 2026-25027, Sec. I.B]. The source contains no EU-specific provisions; other relevance is indirect only [FR Doc. 2026-25027, Sec. I.B].",
+  "action_items": [
+   "Re-run de minimis calculations for foreign-made items destined to Syria using the 25 percent threshold and the narrowed set of controlled U.S.-origin content [FR Doc. 2026-25027, Sec. I.B; Sec. II.B.3].",
+   "Confirm item classification and, for CCL items, the reasons for control in the revised Commerce Country Chart row for Syria; NP 2, FC 1, AT 1 and AT 2 are not marked [FR Doc. 2026-25027, Sec. II.A.4].",
+   "Retain license requirement analysis for advanced computing items to or within Syria under §742.6(a)(6)(iii), and assess availability of License Exceptions ACA and ACM [FR Doc. 2026-25027, Sec. I.B].",
+   "Screen transactions against part 744 end-use and end-user controls, including §744.24 where entities provide access to advanced compute to entities in Country Group D:5 or Macau [FR Doc. 2026-25027, Sec. I.B].",
+   "Do not rely on License Exceptions LVS, GBS or TSR for Syria [FR Doc. 2026-25027, Sec. I.B].",
+   "Review use of License Exceptions SPP and CCD for Syria, which are removed or no longer list Syria [FR Doc. 2026-25027, Sec. II.A.2; Sec. II.A.3]."
+  ],
+  "confidence": "high",
+  "citations": [
+   {
+    "pinpoint": "FR Doc. 2026-25027, Summary; DATES",
+    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25027, Sec. I.A; Sec. I.B",
+    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25027, Sec. II.A.1 to II.A.5",
+    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25027, Sec. II.B.1 to II.B.5",
+    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25027, Sec. II.C.1 to II.C.5; Sec. II.D; Sec. II.E",
+    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25027, Rulemaking Requirements, para. 2",
+    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-25027, Supp. No. 1 to Part 738 and Supp. No. 1 to Part 740 amendatory text",
+    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations"
    }
   ],
   "entries_affected": [],
