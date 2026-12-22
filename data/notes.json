@@ -1,5 +1,63 @@
 [
  {
+  "action_date": "2026-12-22",
+  "archived_on": "2026-12-22",
+  "jurisdiction": "US",
+  "change_type": "Rule change",
+  "id": "note-39aff20f9c845c60",
+  "headline": "BIS adds 47 entities to the Entity List across 12 destinations, including one in France; presumption of denial",
+  "what_changed": "BIS amended the Entity List by adding 47 entities under the destinations of Brazil, China, France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand and the UAE [FR Doc. 2026-26009, Summary]. The additions are made on the basis that the entities are determined to be acting contrary to US national security or foreign policy interests [FR Doc. 2026-26009, Summary]. The stated grounds for the additions include diversion of advanced semiconductors, servers and advanced computing commodities to unauthorized or concerned end users, including provision of compute to remote end users of concern [FR Doc. 2026-26009, Entity List Decisions: Additions]. Further stated grounds include dilatory, evasive or misleading behavior during end-use checks, business with entities associated with Pakistani military programs, and transshipment of US-origin aircraft parts to Russia [FR Doc. 2026-26009, Entity List Decisions: Additions]. The rule also modifies three existing entries [FR Doc. 2026-26009, Modifications to the Entity List]. Under Malaysia, the entry for PT Megaspeed International is revised to read Megaspeed International Sdn Bhd, and the MSFusion Sdn Bhd entry has an existing postal code corrected [FR Doc. 2026-26009, Modifications to the Entity List]. Under Singapore, the Swiftdata Pte Ltd entry is revised to include an additional address [FR Doc. 2026-26009, Modifications to the Entity List]. The amendatory instructions add the entries to Supplement 4 to Part 744 and remove the Malaysia entry for PT Megaspeed International [FR Doc. 2026-26009, Amendatory instruction 2(f)(iii)]. The rule was issued as a final rule without prior notice and comment under section 1762 of ECRA [FR Doc. 2026-26009, Export Control Reform Act of 2018].",
+  "who_is_affected": "Persons whose transactions involve any of the 47 added entities as a party to an export, reexport or transfer (in-country) of items subject to the EAR are affected [FR Doc. 2026-26009, Background: The Entity List]. The added entities are located in Brazil, China, France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand and the UAE [FR Doc. 2026-26009, Summary]. Alprotek Technology Limited is listed under both China and Taiwan, Greaterheat and Titan AI Tech are each listed under both Malaysia and Singapore, and Quality Solutions is listed under both Pakistan and the UAE [FR Doc. 2026-26009, Supplement 4 to Part 744]. The France entry is Novagate Cloud at 231 rue Saint-Honoré, 75001, Paris, an affiliate of Novagate Cloud Pte Ltd of Singapore [FR Doc. 2026-26009, Supplement 4 to Part 744: France]. Other Novagate Cloud affiliates are added under Brazil, Indonesia, Malaysia and Thailand [FR Doc. 2026-26009, Entity List Decisions: Additions]. Footnote 4 applies to Alprotek Technology Limited, Global Chip Limited and Wild Bidder Limited (China) [FR Doc. 2026-26009, Supplement 4 to Part 744: China]. Footnote 4 also applies to CHK Trading, Cosmos International Consultancy, Fusion Digital, Gamma Ilham, Greaterheat and Titan AI Tech (Malaysia) [FR Doc. 2026-26009, Supplement 4 to Part 744: Malaysia]. In Singapore, footnote 4 applies to Aperia International, A-Speed Infotech, Aurica, DSPA-Asia, Greaterheat, ICool, IP Management Service, Metacarbon, Pilot Cloud and Titan AI Tech [FR Doc. 2026-26009, Supplement 4 to Part 744: Singapore]. Footnote 4 also applies to Mind SJ Corporation (South Korea), and to Alprotek Technology Limited and Redstone Auto Electrics (Taiwan) [FR Doc. 2026-26009, Supplement 4 to Part 744: South Korea and Taiwan]. Three existing entries (Megaspeed International in Malaysia, MSFusion in Malaysia, Swiftdata in Singapore) are modified [FR Doc. 2026-26009, Modifications to the Entity List].",
+  "instruments": [
+   "15 CFR Part 744, Supplement No. 4 (Entity List)",
+   "15 CFR 744.11",
+   "15 CFR 734.9(e)(2) (foreign-produced items, footnote 4 entries)",
+   "Export Control Reform Act of 2018 (50 U.S.C. 4801-4852)"
+  ],
+  "effective_dates": [
+   "December 18, 2026 (rule effective date)",
+   "January 19, 2027 (savings clause: latest completion date for shipments en route aboard a carrier on December 18, 2026)"
+  ],
+  "licence_posture": "All 47 entities are added with a license requirement for all items subject to the EAR [FR Doc. 2026-26009, Entity List Decisions: Additions]. Licenses will be reviewed under a presumption of denial [FR Doc. 2026-26009, Entity List Decisions: Additions]. For the footnote 4 entities, items subject to the EAR include foreign-produced items subject to the EAR under section 734.9(e)(2) [FR Doc. 2026-26009, Entity List Decisions: Additions]. The table shows the same license requirement and presumption of denial for the modified entries of Megaspeed International, MSFusion and Swiftdata [FR Doc. 2026-26009, Supplement 4 to Part 744: Malaysia and Singapore]. The rule states that the EAR limits the availability of most license exceptions when a listed entity is a party to a transaction, and that the impact on license exceptions is described in the Federal Register document adding the listing [FR Doc. 2026-26009, Background: The Entity List]. Under the savings clause, shipments removed from eligibility for a License Exception or for export, reexport or transfer (in-country) without a license that were en route aboard a carrier on December 18, 2026 may proceed under the previous eligibility if completed no later than January 19, 2027 [FR Doc. 2026-26009, Savings Clause].",
+  "relevance_eu_exporters": "One added entity, Novagate Cloud at a Paris address, is located in France, and the license requirement applies to exports, reexports and transfers (in-country) of items subject to the EAR where a listed entity is a party [FR Doc. 2026-26009, Supplement 4 to Part 744: France; Background: The Entity List]. For the 22 footnote 4 listings under China, Malaysia, Singapore, South Korea and Taiwan, the license requirement extends to foreign-produced items subject to the EAR under section 734.9(e)(2) [FR Doc. 2026-26009, Supplement 4 to Part 744, footnote 4]. The France entry does not carry footnote 4 [FR Doc. 2026-26009, Supplement 4 to Part 744: France]. No other EU-specific mechanism is stated in the source.",
+  "action_items": [
+   "Screen counterparties, consignees and end users against the 47 added entries and their listed aliases and addresses, including the Novagate Cloud affiliates in Brazil, France, Indonesia, Malaysia, Singapore and Thailand.",
+   "Identify which counterparties carry footnote 4, since the license requirement for them covers foreign-produced items subject to the EAR under section 734.9(e)(2).",
+   "Check the modified entries (Megaspeed International Sdn Bhd, formerly PT Megaspeed International; MSFusion; Swiftdata) against existing screening records.",
+   "Check shipments en route on December 18, 2026 against the savings clause deadline of January 19, 2027."
+  ],
+  "confidence": "high",
+  "citations": [
+   {
+    "pinpoint": "FR Doc. 2026-26009, Summary and Dates",
+    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-26009, Entity List Decisions: Additions",
+    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-26009, Modifications to the Entity List",
+    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-26009, Savings Clause",
+    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list"
+   },
+   {
+    "pinpoint": "FR Doc. 2026-26009, Supplement 4 to Part 744 (table and footnote 4)",
+    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list"
+   }
+  ],
+  "entries_affected": [],
+  "parameter_deltas": [],
+  "series_500_flag": false,
+  "national_lists_touched": [],
+  "reclassification_impact": "not stated in source",
+  "licence_impact": "not stated in source",
+  "materiality": null
+ },
+ {
   "action_date": "2026-12-21",
   "archived_on": "2026-12-21",
   "jurisdiction": "US",
