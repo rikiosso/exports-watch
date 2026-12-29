@@ -1146,6 +1146,576 @@
   "materiality": null
  },
  {
+  "action_date": "2026-11-20",
+  "archived_on": "2026-12-29",
+  "jurisdiction": "EU",
+  "change_type": "Annex I update",
+  "id": "note-f2128c01e48df5c6",
+  "headline": "Annex I consolidated version of 20 Nov 2026 adds five 500-series entries and modifies many others",
+  "what_changed": "Consolidated Annex I version 02021R0821-20261120 replaces version 02021R0821-20260921 [CELEX 02021R0821-20261120, diff.version_before / diff.version_after]. Five entries are added: 1B501, 1B504, 1C507, 5E501 and 9E503, and all five are listed as 500-series additions [CELEX 02021R0821-20261120, diff.entries_added; diff.series_500_added]. No entries are removed [CELEX 02021R0821-20261120, diff.entries_removed]. The entries_modified list runs from 0A001 to 9E102 and covers categories 0 to 9 [CELEX 02021R0821-20261120, diff.entries_modified]. The record reports 1400 parameter deltas, of which 1340 are truncated, so only 60 deltas are visible and they cover entries 0A001 to 1A004 only [CELEX 02021R0821-20261120, diff.parameter_deltas_total; diff.parameter_deltas_truncated]. The visible deltas consist of formatting and wording changes, such as \"N.B.\" to \"NB:\", straight to curly quotation marks, \"×\" to \"x\", decimal points to decimal commas, \"vaporization\" to \"vaporisation\", and \"°C\" to \"ᵒC\" [CELEX 02021R0821-20261120, diff.parameter_deltas]. In 0C004 Note 1, \"EU Member State\" becomes \"Member State\" [CELEX 02021R0821-20261120, diff.parameter_deltas: 0C004]. In the visible deltas, the numeric thresholds are the same before and after [CELEX 02021R0821-20261120, diff.parameter_deltas]. The text of 0B005, 0B006 and 0C001 is restructured so that previously inline items (0B005 items 1-5, 0B006 items a-f and 0C001 items a-d) become separate sub-entries [CELEX 02021R0821-20261120, diff.parameter_deltas: 0B005, 0B006, 0C001]. The text and scope of the five added entries are not stated in source [CELEX 02021R0821-20261120, diff.entries_added]. The deltas for entries after 1A004 are not visible, so it is not stated in source whether they change thresholds [CELEX 02021R0821-20261120, diff.parameter_deltas_truncated].",
+  "who_is_affected": "The record does not define a class of affected persons [CELEX 02021R0821-20261120, diff]. It identifies only the affected Annex I entry codes, so affected parties cannot be derived beyond holders of items or technology that fall under those codes [CELEX 02021R0821-20261120, diff.entries_added; diff.entries_modified].",
+  "instruments": [
+   "Regulation (EU) 2021/821, Annex I (CELEX 02021R0821), consolidated version 02021R0821-20261120",
+   "Prior consolidated version 02021R0821-20260921",
+   "The amending act that produced this version is not stated in source"
+  ],
+  "effective_dates": [
+   "2026-11-20 (in_force, version 02021R0821-20261120)"
+  ],
+  "licence_posture": "Not stated in source [CELEX 02021R0821-20261120, record as a whole]. The record contains no licensing requirements, presumptions, exceptions or transitional provisions [CELEX 02021R0821-20261120, record as a whole].",
+  "relevance_eu_exporters": "The change is to Annex I of Regulation (EU) 2021/821 itself, so it bears directly on EU classification. The source states no extraterritorial mechanism such as a foreign direct product rule, de minimis or transshipment provision. Five 500-series entries are added (1B501, 1B504, 1C507, 5E501, 9E503); their content is not stated in source. Exporters should compare their classifications against the entries listed as added or modified. Holders of existing classifications should revalidate them against the Annex I version in force from 2026-11-20 and record the version relied on.",
+  "action_items": [
+   "Retrieve the full text of 1B501, 1B504, 1C507, 5E501 and 9E503 from the consolidated version and screen the product and technology inventory against them.",
+   "Check the inventory against every code in the modified-entries list, and obtain the full set of 1400 deltas, as the record shows only 60.",
+   "Review the effect of the 0C004 Note 1 wording change (removal of \"EU\") and of the sub-entry restructuring in 0B005, 0B006 and 0C001 on existing classifications.",
+   "Revalidate existing classifications against version 02021R0821-20261120 and record this version in the classification register."
+  ],
+  "confidence": "medium",
+  "citations": [
+   {
+    "pinpoint": "CELEX 02021R0821-20261120, diff.version_before / diff.version_after",
+    "url": "https://publications.europa.eu/resource/celex/02021R0821-20261120"
+   },
+   {
+    "pinpoint": "CELEX 02021R0821-20261120, diff.entries_added; diff.series_500_added",
+    "url": "https://publications.europa.eu/resource/celex/02021R0821-20261120"
+   },
+   {
+    "pinpoint": "CELEX 02021R0821-20261120, diff.entries_modified; diff.entries_removed",
+    "url": "https://publications.europa.eu/resource/celex/02021R0821-20261120"
+   },
+   {
+    "pinpoint": "CELEX 02021R0821-20261120, diff.parameter_deltas; diff.parameter_deltas_total; diff.parameter_deltas_truncated",
+    "url": "https://publications.europa.eu/resource/celex/02021R0821-20261120"
+   }
+  ],
+  "entries_affected": [
+   "1B501",
+   "1B504",
+   "1C507",
+   "5E501",
+   "9E503",
+   "0A001",
+   "0B001",
+   "0B004",
+   "0B005",
+   "0B006",
+   "0C001",
+   "0C004",
+   "1A002",
+   "1A003",
+   "1A004",
+   "1A005",
+   "1A006",
+   "1A007",
+   "1A008",
+   "1A202",
+   "1A227",
+   "1B001",
+   "1B002",
+   "1B101",
+   "1B102",
+   "1B116",
+   "1B117",
+   "1B228",
+   "1B231",
+   "1B232",
+   "1B234",
+   "1C001",
+   "1C002",
+   "1C003",
+   "1C005",
+   "1C007",
+   "1C008",
+   "1C010",
+   "1C011",
+   "1C101",
+   "1C107",
+   "1C111",
+   "1C116",
+   "1C117",
+   "1C118",
+   "1C202",
+   "1C210",
+   "1C216",
+   "1C230",
+   "1C235",
+   "1C236",
+   "1C350",
+   "1C351",
+   "1C353",
+   "1C450",
+   "1C513",
+   "1D001",
+   "1E002",
+   "1E201",
+   "2A001",
+   "2A226",
+   "2B001",
+   "2B002",
+   "2B003",
+   "2B004",
+   "2B005",
+   "2B006",
+   "2B007",
+   "2B008",
+   "2B009",
+   "2B104",
+   "2B109",
+   "2B116",
+   "2B119",
+   "2B201",
+   "2B206",
+   "2B209",
+   "2B225",
+   "2B226",
+   "2B227",
+   "2B228",
+   "2B230",
+   "2B232",
+   "2B233",
+   "2B350",
+   "2B352",
+   "2B510",
+   "2D002",
+   "2D101",
+   "2E003",
+   "2E503",
+   "3A001",
+   "3A002",
+   "3A101",
+   "3A102",
+   "3A201",
+   "3A229",
+   "3A230",
+   "3A231",
+   "3A232",
+   "3A233",
+   "3A501",
+   "3A502",
+   "3B001",
+   "3B501",
+   "3B503",
+   "3C003",
+   "3C005",
+   "3D001",
+   "3D002",
+   "3D003",
+   "3D006",
+   "3D507",
+   "3E001",
+   "3E002",
+   "3E003",
+   "3E004",
+   "3E101",
+   "3E505",
+   "4A001",
+   "4A003",
+   "4A004",
+   "4A506",
+   "4A507",
+   "4D001",
+   "4E001",
+   "5A001",
+   "5A002",
+   "5A004",
+   "5A101",
+   "5D001",
+   "5D002",
+   "5E001",
+   "5E002",
+   "6A001",
+   "6A002",
+   "6A003",
+   "6A004",
+   "6A005",
+   "6A006",
+   "6A007",
+   "6A008",
+   "6A102",
+   "6A107",
+   "6A108",
+   "6A203",
+   "6A205",
+   "6B008",
+   "6B108",
+   "6C002",
+   "6C004",
+   "6C005",
+   "6D003",
+   "6D103",
+   "6E003",
+   "6E101",
+   "7A001",
+   "7A002",
+   "7A003",
+   "7A004",
+   "7A005",
+   "7A006",
+   "7A008",
+   "7A101",
+   "7A102",
+   "7A103",
+   "7A105",
+   "7A117",
+   "7B002",
+   "7D002",
+   "7E004",
+   "8A001",
+   "8A002",
+   "8C001",
+   "8E002",
+   "9A001",
+   "9A002",
+   "9A004",
+   "9A005",
+   "9A006",
+   "9A007",
+   "9A008",
+   "9A009",
+   "9A010",
+   "9A011",
+   "9A012",
+   "9A101",
+   "9A102",
+   "9A104",
+   "9A105",
+   "9A106",
+   "9A107",
+   "9A108",
+   "9A109",
+   "9A110",
+   "9A111",
+   "9A115",
+   "9A117",
+   "9A120",
+   "9A350",
+   "9B001",
+   "9B005",
+   "9B006",
+   "9B009",
+   "9B105",
+   "9B106",
+   "9B107",
+   "9B116",
+   "9C110",
+   "9D003",
+   "9D005",
+   "9D105",
+   "9E002",
+   "9E003",
+   "9E101",
+   "9E102"
+  ],
+  "parameter_deltas": [
+   {
+    "entry_code": "0A001.f",
+    "before": "N.B. For zirconium pressure tubes see 0A001.e. and for calandria tubes see 0A001.h.",
+    "after": "NB: For zirconium pressure tubes see 0A001.e. and for calandria tubes see 0A001.h."
+   },
+   {
+    "entry_code": "0A001.h",
+    "before": "'Nuclear reactor internals' specially designed or prepared for use in a \"nuclear reactor\", including support columns for the core, fuel channels, calandria tubes, thermal shields, baffles, core grid plates, and diffuser plates;",
+    "after": "‘Nuclear reactor internals’ specially designed or prepared for use in a \"nuclear reactor\", including support columns for the core, fuel channels, calandria tubes, thermal shields, baffles, core grid plates, and diffuser plates;"
+   },
+   {
+    "entry_code": "0A001.h",
+    "before": "Technical Note: In 0A001.h. 'nuclear reactor internals' means any major structure within a reactor vessel which has one or more functions such as supporting the core, maintaining fuel alignment, directing primary coolant flow, providing radiation shields for the reactor vessel, and guiding in-core instrumentation.",
+    "after": "Technical Note: In 0A001.h. ‘nuclear reactor internals’ means any major structure within a reactor vessel which has one or more functions such as supporting the core, maintaining fuel alignment, directing primary coolant flow, providing radiation shields for the reactor vessel, and guiding in-core instrumentation."
+   },
+   {
+    "entry_code": "0A001.k",
+    "before": "'External thermal shields' specially designed or prepared for use in a \"nuclear reactor\" for the reduction of heat loss and also for the containment vessel protection.",
+    "after": "‘External thermal shields’ specially designed or prepared for use in a \"nuclear reactor\" for the reduction of heat loss and also for the containment vessel protection."
+   },
+   {
+    "entry_code": "0A001.k",
+    "before": "Technical Note: In 0A001.k. 'external thermal shields' means major structures placed over the reactor vessel which reduce heat loss from the reactor and reduce temperature within the containment vessel.",
+    "after": "Technical Note: In 0A001.k. ‘external thermal shields’ means major structures placed over the reactor vessel which reduce heat loss from the reactor and reduce temperature within the containment vessel."
+   },
+   {
+    "entry_code": "0B001.b",
+    "before": "Technical Note: In 0B001.b. 'high strength-to-density ratio material' means any of the following: 1. Maraging steel capable of an ultimate tensile strength of 1,95 GPa or more; 2. Aluminium alloys capable of an ultimate tensile strength of 0,46 GPa or more; or 3. \"Fibrous or filamentary materials\" with a \"specific modulus\" of more than 3,18 × 10⁶m and a \"specific tensile strength\" greater than 7,62 × 10⁴ m;",
+    "after": "Technical Note: In 0B001.b. ‘high strength-to-density ratio material’ means any of the following: 1. Maraging steel capable of an ultimate tensile strength of 1,95 GPa or more; 2. Aluminium alloys capable of an ultimate tensile strength of 0,46 GPa or more; or 3. \"Fibrous or filamentary materials\" with a \"specific modulus\" of more than 3,18 x 10⁶m and a \"specific tensile strength\" greater than 7,62 x 10⁴ m;"
+   },
+   {
+    "entry_code": "0B001.b.3",
+    "before": "Rotor tube cylinders with a wall thickness of 12 mm or less, a diameter of between 75 mm and 650 mm, made from 'high strength-to-density ratio materials';",
+    "after": "Rotor tube cylinders with a wall thickness of 12 mm or less, a diameter of between 75 mm and 650 mm, made from ‘high strength-to-density ratio materials’;"
+   },
+   {
+    "entry_code": "0B001.b.4",
+    "before": "Rings or bellows with a wall thickness of 3 mm or less and a diameter of between 75 mm and 650 mm and designed to give local support to a rotor tube or to join a number together, made from 'high strength-to-density ratio materials';",
+    "after": "Rings or bellows with a wall thickness of 3 mm or less and a diameter of between 75 mm and 650 mm and designed to give local support to a rotor tube or to join a number together, made from ‘high strength-to-density ratio materials’;"
+   },
+   {
+    "entry_code": "0B001.b.5",
+    "before": "Baffles of between 75 mm and 650 mm diameter for mounting inside a rotor tube, made from 'high strength-to-density ratio materials';",
+    "after": "Baffles of between 75 mm and 650 mm diameter for mounting inside a rotor tube, made from ‘high strength-to-density ratio materials’;"
+   },
+   {
+    "entry_code": "0B001.b.6",
+    "before": "Top or bottom caps of between 75 mm and 650 mm diameter to fit the ends of a rotor tube, made from 'high strength-to-density ratio materials';",
+    "after": "Top or bottom caps of between 75 mm and 650 mm diameter to fit the ends of a rotor tube, made from ‘high strength-to-density ratio materials’;"
+   },
+   {
+    "entry_code": "0B001.d.7.a",
+    "before": "Cryogenic heat exchangers and cryoseparators capable of temperatures of 153K (-120 °C) or less;",
+    "after": "Cryogenic heat exchangers and cryoseparators capable of temperatures of 153 K (-120ᵒC) or less;"
+   },
+   {
+    "entry_code": "0B001.d.7.b",
+    "before": "Cryogenic refrigeration units capable of temperatures of 153 K (-120 °C) or less;",
+    "after": "Cryogenic refrigeration units capable of temperatures of 153 K (-120ᵒC) or less;"
+   },
+   {
+    "entry_code": "0B001.f.1",
+    "before": "Fast reacting ion-exchange resins, pellicular or porous macro-reticulated resins in which the active chemical exchange groups are limited to a coating on the surface of an inactive porous support structure, and other composite structures in any suitable form, including particles or fibres, with diameters of 0,2 mm or less, resistant to concentrated hydrochloric acid and designed to have an exchange rate half-time of less than 10 s and capable of operating at temperatures in the range of 373 K (100 °C) to 473 K (200 °C);",
+    "after": "Fast reacting ion-exchange resins, pellicular or porous macro-reticulated resins in which the active chemical exchange groups are limited to a coating on the surface of an inactive porous support structure, and other composite structures in any suitable form, including particles or fibres, with diameters of 0,2 mm or less, resistant to concentrated hydrochloric acid and designed to have an exchange rate half-time of less than 10 s and capable of operating at temperatures in the range of 373 K (100ᵒC) to 473 K (200ᵒC);"
+   },
+   {
+    "entry_code": "0B001.f.2",
+    "before": "Ion exchange columns (cylindrical) with a diameter greater than 1000 mm, made of or protected by materials resistant to concentrated hydrochloric acid (e.g. titanium or fluorocarbon plastics) and capable of operating at temperatures in the range of 373 K (100 °C) to 473 K (200 °C) and pressures above 0,7 MPa;",
+    "after": "Ion exchange columns (cylindrical) with a diameter greater than 1000 mm, made of or protected by materials resistant to concentrated hydrochloric acid (e.g. titanium or fluorocarbon plastics) and capable of operating at temperatures in the range of 373 K (100ᵒC) to 473 K (200ᵒC) and pressures above 0,7 MPa;"
+   },
+   {
+    "entry_code": "0B001.g.1",
+    "before": "Uranium metal vaporization systems designed to achieve a delivered power of 1 kW or more on the target for use in laser enrichment;",
+    "after": "Uranium metal vaporisation systems designed to achieve a delivered power of 1 kW or more on the target for use in laser enrichment;"
+   },
+   {
+    "entry_code": "0B001.g.2",
+    "before": "N.B. SEE ALSO 2A225.",
+    "after": "NB: SEE ALSO 2A225."
+   },
+   {
+    "entry_code": "0B001.g.5",
+    "before": "N.B. SEE ALSO 6A005 AND 6A205.",
+    "after": "NB: SEE ALSO 6A005 AND 6A205."
+   },
+   {
+    "entry_code": "0B001.h.1",
+    "before": "Supersonic expansion nozzles for cooling mixtures of UF6 and carrier gas to 150 K (-123 °C) or less and made from \"materials resistant to corrosion by UF6\";",
+    "after": "Supersonic expansion nozzles for cooling mixtures of UF6 and carrier gas to 150 K (-123ᵒC) or less and made from \"materials resistant to corrosion by UF6\";"
+   },
+   {
+    "entry_code": "0B001.h.5.a",
+    "before": "Cryogenic heat exchangers and cryoseparators capable of temperatures of 153 K (-120 °C) or less;",
+    "after": "Cryogenic heat exchangers and cryoseparators capable of temperatures of 153 K (-120ᵒC) or less;"
+   },
+   {
+    "entry_code": "0B001.h.5.b",
+    "before": "Cryogenic refrigeration units capable of temperatures of 153 K (-120 °C) or less;",
+    "after": "Cryogenic refrigeration units capable of temperatures of 153 K (-120ᵒC) or less;"
+   },
+   {
+    "entry_code": "0B001.h.6",
+    "before": "N.B. SEE ALSO 6A005 AND 6A205.",
+    "after": "NB: SEE ALSO 6A005 AND 6A205."
+   },
+   {
+    "entry_code": "0B001.j.5",
+    "before": "N.B. SEE ALSO 3A227.",
+    "after": "NB: SEE ALSO 3A227."
+   },
+   {
+    "entry_code": "0B001.j.6",
+    "before": "N.B. SEE ALSO 3A226.",
+    "after": "NB: SEE ALSO 3A226."
+   },
+   {
+    "entry_code": "0B004.b.8",
+    "before": "Complete heavy water finishing units, upgrade systems, or columns with diameters of 0.1 m or greater therefor, for the upgrade of heavy water to reactor-grade deuterium concentration;",
+    "after": "Complete heavy water finishing units, upgrade systems, or columns with diameters of 0,1 m or greater therefor, for the upgrade of heavy water to reactor-grade deuterium concentration;"
+   },
+   {
+    "entry_code": "0B004.b.10.3",
+    "before": "Capable of operating with pressure in the range of 0.1 to 4 MPa; and",
+    "after": "Capable of operating with pressure in the range of 0,1 to 4 MPa; and"
+   },
+   {
+    "entry_code": "0B005",
+    "before": "Technical Note: Specially designed or prepared equipment for the fabrication of \"nuclear reactor\" fuel elements includes equipment which: 1. Normally comes into direct contact with or directly processes or controls the production flow of nuclear materials; 2. Seals the nuclear materials within the cladding; 3. Checks the integrity of the cladding or the seal; 4. Checks the finish treatment of the sealed fuel; or 5. Is used for assembling reactor elements.",
+    "after": "Technical Note: Specially designed or prepared equipment for the fabrication of \"nuclear reactor\" fuel elements includes equipment which:"
+   },
+   {
+    "entry_code": "0B005.1",
+    "before": null,
+    "after": "Normally comes into direct contact with or directly processes or controls the production flow of nuclear materials;"
+   },
+   {
+    "entry_code": "0B005.2",
+    "before": null,
+    "after": "Seals the nuclear materials within the cladding;"
+   },
+   {
+    "entry_code": "0B005.3",
+    "before": null,
+    "after": "Checks the integrity of the cladding or the seal;"
+   },
+   {
+    "entry_code": "0B005.4",
+    "before": null,
+    "after": "Checks the finish treatment of the sealed fuel; or"
+   },
+   {
+    "entry_code": "0B005.5",
+    "before": null,
+    "after": "Is used for assembling reactor elements."
+   },
+   {
+    "entry_code": "0B006",
+    "before": "Note: 0B006 includes: a. Plant for the reprocessing of irradiated \"nuclear reactor\" fuel elements including equipment and components which normally come into direct contact with and directly control the irradiated fuel and the major nuclear material and fission product processing streams; b. Fuel element decladding equipment and chopping or shredding machines, i.e., remotely operated equipment to cut, chop or shear irradiated \"nuclear reactor\" fuel assemblies, bundles or rods; c. Dissolver vessels or dissolvers employing mechanical devices specially designed or prepared for the dissolution of irradiated \"nuclear reactor\" fuel, which are capable of withstanding hot, highly corrosive liquids, and which can be remotely loaded, operated and maintained; d. Solvent extractors, such as packed or pulsed columns, mixer settlers or centrifugal contractors, resistant to the corrosive effects of nitric acid and specially designed or prepared for use in a plant for the reprocessing of irradiated \"natural uranium\", \"depleted uranium\" or \"special fissile materials\"; e. Holding or storage vessels specially designed to be critically safe and resistant to the corrosive effects of nitric acid; Technical Note: Holding or storage vessels may have the following features: 1. Walls or internal structures with a boron equivalent (calculated for all constituent elements as defined in the note to 0C004) of at least two per cent; 2. A maximum diameter of 175 mm for cylindrical vessels; or 3. A maximum width of 75 mm for either a slab or annular vessel. f. Neutron measurement systems specially designed or prepared for integration and use with automated process control systems in a plant for the reprocessing of irradiated \"natural uranium\", \"depleted uranium\" or \"special fissile materials\".",
+    "after": "Note: 0B006 includes:"
+   },
+   {
+    "entry_code": "0B006.a",
+    "before": null,
+    "after": "Plant for the reprocessing of irradiated \"nuclear reactor\" fuel elements including equipment and components which normally come into direct contact with and directly control the irradiated fuel and the major nuclear material and fission product processing streams;"
+   },
+   {
+    "entry_code": "0B006.b",
+    "before": null,
+    "after": "Fuel element decladding equipment and chopping or shredding machines, i.e., remotely operated equipment to cut, chop or shear irradiated \"nuclear reactor\" fuel assemblies, bundles or rods;"
+   },
+   {
+    "entry_code": "0B006.c",
+    "before": null,
+    "after": "Dissolver vessels or dissolvers employing mechanical devices specially designed or prepared for the dissolution of irradiated \"nuclear reactor\" fuel, which are capable of withstanding hot, highly corrosive liquids, and which can be remotely loaded, operated and maintained;"
+   },
+   {
+    "entry_code": "0B006.d",
+    "before": null,
+    "after": "Solvent extractors, such as packed or pulsed columns, mixer settlers or centrifugal contractors, resistant to the corrosive effects of nitric acid and specially designed or prepared for use in a plant for the reprocessing of irradiated \"natural uranium\", \"depleted uranium\" or \"special fissile materials\";"
+   },
+   {
+    "entry_code": "0B006.e",
+    "before": null,
+    "after": "Holding or storage vessels specially designed to be critically safe and resistant to the corrosive effects of nitric acid;"
+   },
+   {
+    "entry_code": "0B006.e",
+    "before": null,
+    "after": "Technical Note: Holding or storage vessels may have the following features:"
+   },
+   {
+    "entry_code": "0B006.e.1",
+    "before": null,
+    "after": "Walls or internal structures with a boron equivalent (calculated for all constituent elements as defined in the note to 0C004) of at least two per cent;"
+   },
+   {
+    "entry_code": "0B006.e.2",
+    "before": null,
+    "after": "A maximum diameter of 175 mm for cylindrical vessels; or"
+   },
+   {
+    "entry_code": "0B006.e.3",
+    "before": null,
+    "after": "A maximum width of 75 mm for either a slab or annular vessel."
+   },
+   {
+    "entry_code": "0B006.f",
+    "before": null,
+    "after": "Neutron measurement systems specially designed or prepared for integration and use with automated process control systems in a plant for the reprocessing of irradiated \"natural uranium\", \"depleted uranium\" or \"special fissile materials\"."
+   },
+   {
+    "entry_code": "0C001",
+    "before": "Note: 0C001 does not control the following: a. Four grammes or less of \"natural uranium\" or \"depleted uranium\" when contained in a sensing component in instruments; b. \"Depleted uranium\" specially fabricated for the following civil non-nuclear applications: 1. Shielding; 2. Packaging; 3. Ballasts having a mass not greater than 100 kg; 4. Counter-weights having a mass not greater than 100 kg; c. Alloys containing less than 5 % thorium; d. Ceramic products containing thorium, which have been manufactured for non-nuclear use.",
+    "after": "Note: 0C001 does not control the following:"
+   },
+   {
+    "entry_code": "0C001.a",
+    "before": null,
+    "after": "Four grammes or less of \"natural uranium\" or \"depleted uranium\" when contained in a sensing component in instruments;"
+   },
+   {
+    "entry_code": "0C001.b",
+    "before": null,
+    "after": "\"Depleted uranium\" specially fabricated for the following civil non-nuclear applications:"
+   },
+   {
+    "entry_code": "0C001.b.1",
+    "before": null,
+    "after": "Shielding;"
+   },
+   {
+    "entry_code": "0C001.b.2",
+    "before": null,
+    "after": "Packaging;"
+   },
+   {
+    "entry_code": "0C001.b.3",
+    "before": null,
+    "after": "Ballasts having a mass not greater than 100 kg;"
+   },
+   {
+    "entry_code": "0C001.b.4",
+    "before": null,
+    "after": "Counter-weights having a mass not greater than 100 kg;"
+   },
+   {
+    "entry_code": "0C001.c",
+    "before": null,
+    "after": "Alloys containing less than 5 % thorium;"
+   },
+   {
+    "entry_code": "0C001.d",
+    "before": null,
+    "after": "Ceramic products containing thorium, which have been manufactured for non-nuclear use."
+   },
+   {
+    "entry_code": "0C004",
+    "before": "Graphite having a purity level better than 5 parts per million 'boron equivalent' and with a density greater than 1,50 g/cm³ for use in a \"nuclear reactor\", in quantities exceeding 1 kg.",
+    "after": "Graphite having a purity level better than 5 parts per million ‘boron equivalent’ and with a density greater than 1,50 g/cm³ for use in a \"nuclear reactor\", in quantities exceeding 1 kg."
+   },
+   {
+    "entry_code": "0C004",
+    "before": "N.B. SEE ALSO 1C107.",
+    "after": "NB: SEE ALSO 1C107."
+   },
+   {
+    "entry_code": "0C004",
+    "before": "Note 1: For the purpose of export control, the competent authorities of the EU Member State in which the exporter is established will determine whether or not the exports of graphite meeting the above specifications are for \"nuclear reactor\" use. 0C004 does not control graphite having a purity level better than 5 ppm (parts per million) boron equivalent and with a density greater than 1,50 g/cm³ not for use in a \"nuclear reactor\".",
+    "after": "Note 1: For the purpose of export control, the competent authorities of the Member State in which the exporter is established will determine whether or not the exports of graphite meeting the above specifications are for \"nuclear reactor\" use. 0C004 does not control graphite having a purity level better than 5 ppm (parts per million) boron equivalent and with a density greater than 1,50 g/cm³ not for use in a \"nuclear reactor\"."
+   },
+   {
+    "entry_code": "0C004",
+    "before": "Note 2: In 0C004, 'boron equivalent' (BE) is defined as the sum of BEz for impurities (excluding BEcarbon since carbon is not considered an impurity) including boron, where: BEZ (ppm) = CF × concentration of element Z in ppm; where CF is the conversion factor = (σZAB) / (σBAZ) and σB and σZ are the thermal neutron capture cross sections (in barns) for naturally occurring boron and element Z respectively; and AB and AZ are the atomic masses of naturally occurring boron and element Z respectively.",
+    "after": "Note 2: In 0C004, ‘boron equivalent’ (BE) is defined as the sum of BEz for impurities (excluding BEcarbon since carbon is not considered an impurity) including boron, where: BEZ (ppm) = CF × concentration of element Z in ppm; σΖ ABwhere CF is the conversion factor=——σΒ AZ and σΒ and σΖ are the thermal neutron capture cross sections (in barns) for naturally occurring boron and element Z respectively; and AB and AZ are the atomic masses of naturally occurring boron and element Z respectively."
+   },
+   {
+    "entry_code": "1A002",
+    "before": "N.B. SEE ALSO 1A202, 9A010 and 9A110.",
+    "after": "NB: SEE ALSO 1A202, 9A010 and 9A110."
+   },
+   {
+    "entry_code": "1A002.b.1.a",
+    "before": "A \"specific modulus\" exceeding 10,15 × 10⁶ m; and",
+    "after": "A \"specific modulus\" exceeding 10,15 x 10⁶ m; and"
+   },
+   {
+    "entry_code": "1A002.b.1.b",
+    "before": "A \"specific tensile strength\" exceeding 17,7 × 10⁴ m; or",
+    "after": "A \"specific tensile strength\" exceeding 17,7 x 10⁴ m; or"
+   },
+   {
+    "entry_code": "1A003",
+    "before": "N.B. For \"fusible\" aromatic polyimides in any form, see 1C008.a.3.",
+    "after": "NB: For \"fusible\" aromatic polyimides in any form, see 1C008.a.3."
+   },
+   {
+    "entry_code": "1A004",
+    "before": "N.B. SEE ALSO MILITARY GOODS CONTROLS, 2B351 AND 2B352.",
+    "after": "NB: SEE ALSO MILITARY GOODS CONTROLS, 2B351 AND 2B352."
+   }
+  ],
+  "series_500_flag": true,
+  "national_lists_touched": [],
+  "reclassification_impact": "Holders of existing classifications under entries in the modified list, and of products or technology not previously classified that may fall under the added entries 1B501, 1B504, 1C507, 5E501 or 9E503, should revalidate them against Annex I version 02021R0821-20261120, in force from 2026-11-20. The visible deltas (entries 0A001 to 1A004) show no numeric threshold change, but they include a wording change in 0C004 Note 1 and the splitting of 0B005, 0B006 and 0C001 notes into sub-entries. The remaining deltas, 1340 of 1400, are truncated in the record and must be checked against the full consolidated text.",
+  "licence_impact": "not stated in source",
+  "materiality": null
+ },
+ {
   "action_date": "2026-11-19",
   "archived_on": "2026-11-19",
   "jurisdiction": "US",
